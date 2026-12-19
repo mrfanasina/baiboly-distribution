@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "version_code": 5,
-  "version_name": "5.4",
-  "apk_url": "https://github.com/mrfanasina/Baiboly-Releases/releases/download/5.4/Baiboly-v5.4.apk",
+  "version_name": "5.5-beta",
+  "apk_url": "https://github.com/mrfanasina/Baiboly-Releases/releases/download/5.5-beta/Baiboly-v5.5.apk",
   "file_size": 38945634,
-  "sha256": "750ee87a941795d0fa23dfc25a2f93304a2018903a346767d4590fcc47c65499",
-  "published_at": "2026-11-15",
+  "sha256": "b3fd7060a29daf65da193f6fd513298ae7e0927fb340e629a629c4da1d84e59d",
+  "published_at": "2026-12-20",
   "forced": false,
   "min_supported_version_code": 1,
   "changelog": [
-    "Fanatsarana hoan'ny tablette sy tv"
+    "Fanatsarana ny fanamboarana fandaharana "
  ]
 }
