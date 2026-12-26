@@ -1,7 +1,6 @@
-
 {
   "schema_version": 1,
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-26",
   "categories": [
     {
       "id": "application",
@@ -149,6 +148,22 @@
           "version": "1.0",
           "status": ["old"],
           "published_at": "2026-11-16",
+          "language": "mg",
+          "enabled": true
+        },
+        {
+          "id": "perikopa-2027",
+          "title": "Perikopa 2027",
+          "description": "Vakiteny sy perikopa isan'andro ho an'ny taona 2027.",
+          "type": "json",
+          "url": "https://github.com/mrfanasina/baiboly-distribution/releases/download/m2027/2027.json",
+          "mime_type": "application/json",
+          "file_name": "2027.json",
+          "file_size": 0,
+          "sha256": "",
+          "version": "2027",
+          "status": ["latest", "stable"],
+          "published_at": "2026-12-26",
           "language": "mg",
           "enabled": true
         }
