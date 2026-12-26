@@ -1,0 +1,5990 @@
+{
+ "format": "baiboly-perikopa",
+ "version": 1,
+ "year": 2027,
+ "months": [
+  {
+   "month_name": "Janoary",
+   "theme": "Kristy maneho ny tenany amin'ny asa",
+   "isa": 1,
+   "tsianjery": {
+    "teny": "Ny Raiko miasa mandraka ankehitriny, ary Izaho koa miasa",
+    "ref": "Jao 5.17b"
+   },
+   "days": [
+    {
+     "date": "2027-01-01",
+     "name": "Taom-baovao",
+     "season": "",
+     "readings": [
+      "Sal 67.1-7",
+      "Mat 13.16-17",
+      "Heb 13.20-21"
+     ],
+     "alahady": false,
+     "ref": "Mat 13.16-17",
+     "boky": "Mat",
+     "toko": 13,
+     "andininy_voalohany": 16,
+     "andininy_farany": 17,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 13.16-17",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 67.1-7",
+      "Mat 13.16-17",
+      "Heb 13.20-21"
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 13.20-21"
+     ],
+     "alahady": false,
+     "ref": "Heb 13.20-21",
+     "boky": "Heb",
+     "toko": 13,
+     "andininy_voalohany": 20,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-01-03",
+     "name": "Alahady Epifania",
+     "season": "",
+     "readings": [
+      "Gen 1.26-31",
+      "Jao 5.30-38",
+      "Rom 8.1-4"
+     ],
+     "alahady": true,
+     "ref": "Gen 1.26-31",
+     "boky": "Gen",
+     "toko": 1,
+     "andininy_voalohany": 26,
+     "andininy_farany": 31,
+     "fanamarihana": null,
+     "mofonaina_androany": "Gen 1.26-31",
+     "mitovy": true,
+     "perikopa_source": [
+      "Gen 1.26-31",
+      "Jao 5.30-38",
+      "Rom 8.1-4"
+     ]
+    },
+    {
+     "date": "2027-01-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 4.46-53"
+     ],
+     "alahady": false,
+     "ref": "Jao 4.46-53",
+     "boky": "Jao",
+     "toko": 4,
+     "andininy_voalohany": 46,
+     "andininy_farany": 53
+    },
+    {
+     "date": "2027-01-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 5.30-38"
+     ],
+     "alahady": false,
+     "ref": "Jao 5.30-38",
+     "boky": "Jao",
+     "toko": 5,
+     "andininy_voalohany": 30,
+     "andininy_farany": 38
+    },
+    {
+     "date": "2027-01-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 67.1-7"
+     ],
+     "alahady": false,
+     "ref": "Sal 67.1-7",
+     "boky": "Sal",
+     "toko": 67,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-01-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 7.18-23"
+     ],
+     "alahady": false,
+     "ref": "Lio 7.18-23",
+     "boky": "Lio",
+     "toko": 7,
+     "andininy_voalohany": 18,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-01-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 8.1-4"
+     ],
+     "alahady": false,
+     "ref": "Rom 8.1-4",
+     "boky": "Rom",
+     "toko": 8,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-01-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Neh 6.11-19"
+     ],
+     "alahady": false,
+     "ref": "Neh 6.11-19",
+     "boky": "Neh",
+     "toko": 6,
+     "andininy_voalohany": 11,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-01-10",
+     "name": "Alahady I manaraka ny Epifania",
+     "season": "",
+     "readings": [
+      "Deo 11.1-9",
+      "Mat 16.13-19",
+      "Asa 19.11-22"
+     ],
+     "alahady": true,
+     "ref": "Deo 11.1-9",
+     "boky": "Deo",
+     "toko": 11,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9,
+     "fanamarihana": null,
+     "mofonaina_androany": "Deo 11.1-9",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 11.1-9",
+      "Mat 16.13-19",
+      "Asa 19.11-22"
+     ]
+    },
+    {
+     "date": "2027-01-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 4.16-22"
+     ],
+     "alahady": false,
+     "ref": "Lio 4.16-22",
+     "boky": "Lio",
+     "toko": 4,
+     "andininy_voalohany": 16,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-01-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 16.13-19"
+     ],
+     "alahady": false,
+     "ref": "Mat 16.13-19",
+     "boky": "Mat",
+     "toko": 16,
+     "andininy_voalohany": 13,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-01-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 17.20-30"
+     ],
+     "alahady": false,
+     "ref": "Lio 17.20-30",
+     "boky": "Lio",
+     "toko": 17,
+     "andininy_voalohany": 20,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-01-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 19.11-22"
+     ],
+     "alahady": false,
+     "ref": "Asa 19.11-22",
+     "boky": "Asa",
+     "toko": 19,
+     "andininy_voalohany": 11,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-01-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 3.14-22"
+     ],
+     "alahady": false,
+     "ref": "Apo 3.14-22",
+     "boky": "Apo",
+     "toko": 3,
+     "andininy_voalohany": 14,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-01-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Mpan 18.36-39"
+     ],
+     "alahady": false,
+     "ref": "1Mpan 18.36-39",
+     "boky": "1Mpan",
+     "toko": 18,
+     "andininy_voalohany": 36,
+     "andininy_farany": 39
+    },
+    {
+     "date": "2027-01-17",
+     "name": "Alahady II manaraka ny Epifania",
+     "season": "",
+     "readings": [
+      "Sal 145.8-21",
+      "Jao 6.47-51",
+      "1Kor 11.20-34"
+     ],
+     "alahady": true,
+     "ref": "Sal 145.8-21",
+     "boky": "Sal",
+     "toko": 145,
+     "andininy_voalohany": 8,
+     "andininy_farany": 21,
+     "fanamarihana": null,
+     "mofonaina_androany": "Sal 145.8-21",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 145.8-21",
+      "Jao 6.47-51",
+      "1Kor 11.20-34"
+     ]
+    },
+    {
+     "date": "2027-01-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 34.5-9"
+     ],
+     "alahady": false,
+     "ref": "Eks 34.5-9",
+     "boky": "Eks",
+     "toko": 34,
+     "andininy_voalohany": 5,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-01-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 6.47-51"
+     ],
+     "alahady": false,
+     "ref": "Jao 6.47-51",
+     "boky": "Jao",
+     "toko": 6,
+     "andininy_voalohany": 47,
+     "andininy_farany": 51
+    },
+    {
+     "date": "2027-01-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 13.10-17"
+     ],
+     "alahady": false,
+     "ref": "Lio 13.10-17",
+     "boky": "Lio",
+     "toko": 13,
+     "andininy_voalohany": 10,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-01-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 11.20-34"
+     ],
+     "alahady": false,
+     "ref": "1Kor 11.20-34",
+     "boky": "1Kor",
+     "toko": 11,
+     "andininy_voalohany": 20,
+     "andininy_farany": 34
+    },
+    {
+     "date": "2027-01-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 5.14-18"
+     ],
+     "alahady": false,
+     "ref": "Jao 5.14-18",
+     "boky": "Jao",
+     "toko": 5,
+     "andininy_voalohany": 14,
+     "andininy_farany": 18
+    },
+    {
+     "date": "2027-01-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Mpan 1.1-10"
+     ],
+     "alahady": false,
+     "ref": "2Mpan 1.1-10",
+     "boky": "2Mpan",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-01-24",
+     "name": "Alahady III manaraka ny Epifania",
+     "season": "",
+     "readings": [
+      "Eks 14.1-14",
+      "Jao 14.8-11",
+      "1Jao 1.1-4"
+     ],
+     "alahady": true,
+     "ref": "Eks 14.1-14",
+     "boky": "Eks",
+     "toko": 14,
+     "andininy_voalohany": 1,
+     "andininy_farany": 14,
+     "fanamarihana": "FFKM",
+     "mofonaina_androany": "Eks 14.1-14",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eks 14.1-14",
+      "Jao 14.8-11",
+      "1Jao 1.1-4"
+     ]
+    },
+    {
+     "date": "2027-01-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mik 3.5-8"
+     ],
+     "alahady": false,
+     "ref": "Mik 3.5-8",
+     "boky": "Mik",
+     "toko": 3,
+     "andininy_voalohany": 5,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-01-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 14.8-11"
+     ],
+     "alahady": false,
+     "ref": "Jao 14.8-11",
+     "boky": "Jao",
+     "toko": 14,
+     "andininy_voalohany": 8,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-01-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 44.24-28"
+     ],
+     "alahady": false,
+     "ref": "Isa 44.24-28",
+     "boky": "Isa",
+     "toko": 44,
+     "andininy_voalohany": 24,
+     "andininy_farany": 28
+    },
+    {
+     "date": "2027-01-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Jao 1.1-4"
+     ],
+     "alahady": false,
+     "ref": "1Jao 1.1-4",
+     "boky": "1Jao",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-01-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 2.6-15"
+     ],
+     "alahady": false,
+     "ref": "1Kor 2.6-15",
+     "boky": "1Kor",
+     "toko": 2,
+     "andininy_voalohany": 6,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-01-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 5.25-34"
+     ],
+     "alahady": false,
+     "ref": "Mar 5.25-34",
+     "boky": "Mar",
+     "toko": 5,
+     "andininy_voalohany": 25,
+     "andininy_farany": 34
+    },
+    {
+     "date": "2027-01-31",
+     "name": "Alahady IV manaraka ny Epifania",
+     "season": "",
+     "readings": [
+      "Eze 20.39-44",
+      "Lio 7.18-23",
+      "Apo 3.14-22"
+     ],
+     "alahady": true,
+     "ref": "Eze 20.39-44",
+     "boky": "Eze",
+     "toko": 20,
+     "andininy_voalohany": 39,
+     "andininy_farany": 44,
+     "fanamarihana": "Marary hoditra",
+     "mofonaina_androany": "Eze 20.39-44",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eze 20.39-44",
+      "Lio 7.18-23",
+      "Apo 3.14-22"
+     ]
+    }
+   ]
+  },
+  {
+   "month_name": "Febroary",
+   "theme": "Kristy mofonaina isan-tokantrano",
+   "isa": 2,
+   "tsianjery": {
+    "teny": "...Tsy mofo ihany no iveloman'ny olona; fa izay rehetra aloaky ny vavan'i Jehovah no iveloman'ny olona.",
+    "ref": "Deo 8.3b"
+   },
+   "days": [
+    {
+     "date": "2027-02-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 2.21-24"
+     ],
+     "alahady": false,
+     "ref": "Lio 2.21-24",
+     "boky": "Lio",
+     "toko": 2,
+     "andininy_voalohany": 21,
+     "andininy_farany": 24
+    },
+    {
+     "date": "2027-02-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 8.1-8"
+     ],
+     "alahady": false,
+     "ref": "Deo 8.1-8",
+     "boky": "Deo",
+     "toko": 8,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-02-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Mpan 18.1-6"
+     ],
+     "alahady": false,
+     "ref": "2Mpan 18.1-6",
+     "boky": "2Mpan",
+     "toko": 18,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-02-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Kol 2.8-15"
+     ],
+     "alahady": false,
+     "ref": "Kol 2.8-15",
+     "boky": "Kol",
+     "toko": 2,
+     "andininy_voalohany": 8,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-02-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 25.21-28"
+     ],
+     "alahady": false,
+     "ref": "Oha 25.21-28",
+     "boky": "Oha",
+     "toko": 25,
+     "andininy_voalohany": 21,
+     "andininy_farany": 28
+    },
+    {
+     "date": "2027-02-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Jao 2.12-17"
+     ],
+     "alahady": false,
+     "ref": "1Jao 2.12-17",
+     "boky": "1Jao",
+     "toko": 2,
+     "andininy_voalohany": 12,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-02-07",
+     "name": "Alahady V manaraka ny Epifania",
+     "season": "",
+     "readings": [
+      "1Sam 1.21-28",
+      "Lio 2.39-52",
+      "1Tim 5.1-8"
+     ],
+     "alahady": true,
+     "ref": "1Sam 1.21-28",
+     "boky": "1Sam",
+     "toko": 1,
+     "andininy_voalohany": 21,
+     "andininy_farany": 28,
+     "fanamarihana": null,
+     "mofonaina_androany": "1Sam 1.21-28",
+     "mitovy": true,
+     "perikopa_source": [
+      "1Sam 1.21-28",
+      "Lio 2.39-52",
+      "1Tim 5.1-8"
+     ]
+    },
+    {
+     "date": "2027-02-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tan 29.1-11"
+     ],
+     "alahady": false,
+     "ref": "2Tan 29.1-11",
+     "boky": "2Tan",
+     "toko": 29,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-02-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 2.39-52"
+     ],
+     "alahady": false,
+     "ref": "Lio 2.39-52",
+     "boky": "Lio",
+     "toko": 2,
+     "andininy_voalohany": 39,
+     "andininy_farany": 52
+    },
+    {
+     "date": "2027-02-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 51.1-3"
+     ],
+     "alahady": false,
+     "ref": "Isa 51.1-3",
+     "boky": "Isa",
+     "toko": 51,
+     "andininy_voalohany": 1,
+     "andininy_farany": 3
+    },
+    {
+     "date": "2027-02-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 5.1-8"
+     ],
+     "alahady": false,
+     "ref": "1Tim 5.1-8",
+     "boky": "1Tim",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-02-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 19.18-23"
+     ],
+     "alahady": false,
+     "ref": "Oha 19.18-23",
+     "boky": "Oha",
+     "toko": 19,
+     "andininy_voalohany": 18,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-02-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Job 2.1-10"
+     ],
+     "alahady": false,
+     "ref": "Job 2.1-10",
+     "boky": "Job",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-02-14",
+     "name": "Karemy I",
+     "season": "",
+     "readings": [
+      "Oha 4.20-27",
+      "Lio 8.19-21",
+      "Kol 3.16-17"
+     ],
+     "alahady": true,
+     "ref": "Oha 4.20-27",
+     "boky": "Oha",
+     "toko": 4,
+     "andininy_voalohany": 20,
+     "andininy_farany": 27,
+     "fanamarihana": "Alahadin'ny Baiboly",
+     "mofonaina_androany": "Oha 4.20-27",
+     "mitovy": true,
+     "perikopa_source": [
+      "Oha 4.20-27",
+      "Lio 8.19-21",
+      "Kol 3.16-17"
+     ]
+    },
+    {
+     "date": "2027-02-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Neh 5.1-11"
+     ],
+     "alahady": false,
+     "ref": "Neh 5.1-11",
+     "boky": "Neh",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-02-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 8.19-21"
+     ],
+     "alahady": false,
+     "ref": "Lio 8.19-21",
+     "boky": "Lio",
+     "toko": 8,
+     "andininy_voalohany": 19,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-02-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 68.1-6"
+     ],
+     "alahady": false,
+     "ref": "Sal 68.1-6",
+     "boky": "Sal",
+     "toko": 68,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-02-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Kol 3.16-17"
+     ],
+     "alahady": false,
+     "ref": "Kol 3.16-17",
+     "boky": "Kol",
+     "toko": 3,
+     "andininy_voalohany": 16,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-02-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 58.6-12"
+     ],
+     "alahady": false,
+     "ref": "Isa 58.6-12",
+     "boky": "Isa",
+     "toko": 58,
+     "andininy_voalohany": 6,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-02-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "File 1.1-7"
+     ],
+     "alahady": false,
+     "ref": "File 1.1-7",
+     "boky": "File",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-02-21",
+     "name": "Karemy II",
+     "season": "",
+     "readings": [
+      "Mpito 5.1-6",
+      "Mat 7.21-27",
+      "1Tim 5.21-25"
+     ],
+     "alahady": true,
+     "ref": "Mpito 5.1-6",
+     "boky": "Mpito",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6,
+     "fanamarihana": "Arsiva FJKM",
+     "mofonaina_androany": "Mpito 5.1-6",
+     "mitovy": true,
+     "perikopa_source": [
+      "Mpito 5.1-6",
+      "Mat 7.21-27",
+      "1Tim 5.21-25"
+     ]
+    },
+    {
+     "date": "2027-02-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Tit 3.3-11"
+     ],
+     "alahady": false,
+     "ref": "Tit 3.3-11",
+     "boky": "Tit",
+     "toko": 3,
+     "andininy_voalohany": 3,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-02-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 7.21-27"
+     ],
+     "alahady": false,
+     "ref": "Mat 7.21-27",
+     "boky": "Mat",
+     "toko": 7,
+     "andininy_voalohany": 21,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-02-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Sam 9.1-13"
+     ],
+     "alahady": false,
+     "ref": "2Sam 9.1-13",
+     "boky": "2Sam",
+     "toko": 9,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-02-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 5.21-25"
+     ],
+     "alahady": false,
+     "ref": "1Tim 5.21-25",
+     "boky": "1Tim",
+     "toko": 5,
+     "andininy_voalohany": 21,
+     "andininy_farany": 25
+    },
+    {
+     "date": "2027-02-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 1.3-19"
+     ],
+     "alahady": false,
+     "ref": "Oha 1.3-19",
+     "boky": "Oha",
+     "toko": 1,
+     "andininy_voalohany": 3,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-02-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 13.1-6"
+     ],
+     "alahady": false,
+     "ref": "Oha 13.1-6",
+     "boky": "Oha",
+     "toko": 13,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-02-28",
+     "name": "Karemy III",
+     "season": "",
+     "readings": [
+      "Gen 17.9-14",
+      "Lio 2.21-24",
+      "Kol 2.8-15"
+     ],
+     "alahady": true,
+     "ref": "Gen 17.9-14",
+     "boky": "Gen",
+     "toko": 17,
+     "andininy_voalohany": 9,
+     "andininy_farany": 14,
+     "fanamarihana": null,
+     "mofonaina_androany": "Gen 17.9-14",
+     "mitovy": true,
+     "perikopa_source": [
+      "Gen 17.9-14",
+      "Lio 2.21-24",
+      "Kol 2.8-15"
+     ]
+    }
+   ]
+  },
+  {
+   "month_name": "Martsa",
+   "theme": "Kristy miasa sy mamonjy izay mino",
+   "isa": 3,
+   "tsianjery": {
+    "teny": "Koa amin'izany dia mahavonjy tokoa izay manatona an'Andriamanitra amin'ny alalany Izy.",
+    "ref": "Heb 7.25a"
+   },
+   "days": [
+    {
+     "date": "2027-03-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 12.1-6"
+     ],
+     "alahady": false,
+     "ref": "Isa 12.1-6",
+     "boky": "Isa",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-03-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 5.19-23"
+     ],
+     "alahady": false,
+     "ref": "Asa 5.19-23",
+     "boky": "Asa",
+     "toko": 5,
+     "andininy_voalohany": 19,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-03-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 4.13-16"
+     ],
+     "alahady": false,
+     "ref": "1Tim 4.13-16",
+     "boky": "1Tim",
+     "toko": 4,
+     "andininy_voalohany": 13,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-03-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 69.13-21"
+     ],
+     "alahady": false,
+     "ref": "Sal 69.13-21",
+     "boky": "Sal",
+     "toko": 69,
+     "andininy_voalohany": 13,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-03-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jod 1-7"
+     ],
+     "alahady": false,
+     "ref": "Jod 1-7",
+     "boky": "Jod",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-03-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 46.1-11"
+     ],
+     "alahady": false,
+     "ref": "Sal 46.1-11",
+     "boky": "Sal",
+     "toko": 46,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-03-07",
+     "name": "Karemy IV",
+     "season": "",
+     "readings": [
+      "Deo 26.16-19",
+      "Jao 4.39-42",
+      "Rom 8.26-30"
+     ],
+     "alahady": true,
+     "ref": "Deo 26.16-19",
+     "boky": "Deo",
+     "toko": 26,
+     "andininy_voalohany": 16,
+     "andininy_farany": 19,
+     "fanamarihana": null,
+     "mofonaina_androany": "Deo 26.16-19",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 26.16-19",
+      "Jao 4.39-42",
+      "Rom 8.26-30"
+     ]
+    },
+    {
+     "date": "2027-03-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tan 32.16-23"
+     ],
+     "alahady": false,
+     "ref": "2Tan 32.16-23",
+     "boky": "2Tan",
+     "toko": 32,
+     "andininy_voalohany": 16,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-03-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 4.39-42"
+     ],
+     "alahady": false,
+     "ref": "Jao 4.39-42",
+     "boky": "Jao",
+     "toko": 4,
+     "andininy_voalohany": 39,
+     "andininy_farany": 42
+    },
+    {
+     "date": "2027-03-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 107.1-9"
+     ],
+     "alahady": false,
+     "ref": "Sal 107.1-9",
+     "boky": "Sal",
+     "toko": 107,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-03-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 8.26-30"
+     ],
+     "alahady": false,
+     "ref": "Rom 8.26-30",
+     "boky": "Rom",
+     "toko": 8,
+     "andininy_voalohany": 26,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-03-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gen 48.13-22"
+     ],
+     "alahady": false,
+     "ref": "Gen 48.13-22",
+     "boky": "Gen",
+     "toko": 48,
+     "andininy_voalohany": 13,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-03-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 3.21-26"
+     ],
+     "alahady": false,
+     "ref": "Rom 3.21-26",
+     "boky": "Rom",
+     "toko": 3,
+     "andininy_voalohany": 21,
+     "andininy_farany": 26
+    },
+    {
+     "date": "2027-03-14",
+     "name": "Karemy V",
+     "season": "",
+     "readings": [
+      "Mpits 3.7-10",
+      "Mat 15.21-28",
+      "2Pet 2.4-16"
+     ],
+     "alahady": true,
+     "ref": "Mpits 3.7-10",
+     "boky": "Mpits",
+     "toko": 3,
+     "andininy_voalohany": 7,
+     "andininy_farany": 10,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mpits 3.7-10",
+     "mitovy": true,
+     "perikopa_source": [
+      "Mpits 3.7-10",
+      "Mat 15.21-28",
+      "2Pet 2.4-16"
+     ]
+    },
+    {
+     "date": "2027-03-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 13.16-25"
+     ],
+     "alahady": false,
+     "ref": "Asa 13.16-25",
+     "boky": "Asa",
+     "toko": 13,
+     "andininy_voalohany": 16,
+     "andininy_farany": 25
+    },
+    {
+     "date": "2027-03-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 15.21-28"
+     ],
+     "alahady": false,
+     "ref": "Mat 15.21-28",
+     "boky": "Mat",
+     "toko": 15,
+     "andininy_voalohany": 21,
+     "andininy_farany": 28
+    },
+    {
+     "date": "2027-03-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Mpan 13.4-7"
+     ],
+     "alahady": false,
+     "ref": "2Mpan 13.4-7",
+     "boky": "2Mpan",
+     "toko": 13,
+     "andininy_voalohany": 4,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-03-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Pet 2.4-16"
+     ],
+     "alahady": false,
+     "ref": "2Pet 2.4-16",
+     "boky": "2Pet",
+     "toko": 2,
+     "andininy_voalohany": 4,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-03-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 7.20-28"
+     ],
+     "alahady": false,
+     "ref": "Heb 7.20-28",
+     "boky": "Heb",
+     "toko": 7,
+     "andininy_voalohany": 20,
+     "andininy_farany": 28
+    },
+    {
+     "date": "2027-03-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Zef 3.14-20"
+     ],
+     "alahady": false,
+     "ref": "Zef 3.14-20",
+     "boky": "Zef",
+     "toko": 3,
+     "andininy_voalohany": 14,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-03-21",
+     "name": "Sampandrofia",
+     "season": "",
+     "readings": [
+      "Zef 3.14-20",
+      "Mar 11.1-11",
+      "Apo 11.15-19"
+     ],
+     "alahady": true,
+     "ref": "Mar 11.1-11",
+     "boky": "Mar",
+     "toko": 11,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11,
+     "fanamarihana": "Sampanasa SAF",
+     "mofonaina_androany": "Mar 11.1-11",
+     "mitovy": true,
+     "perikopa_source": [
+      "Zef 3.14-20",
+      "Mar 11.1-11",
+      "Apo 11.15-19"
+     ]
+    },
+    {
+     "date": "2027-03-22",
+     "name": "Alatsinainy Masina",
+     "season": "",
+     "readings": [
+      "Gen 48.13-22",
+      "Mar 11.12-14",
+      "Asa 5.19-23"
+     ],
+     "alahady": false,
+     "ref": "Mar 11.12-14",
+     "boky": "Mar",
+     "toko": 11,
+     "andininy_voalohany": 12,
+     "andininy_farany": 14,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 11.12-14",
+     "mitovy": true,
+     "perikopa_source": [
+      "Gen 48.13-22",
+      "Mar 11.12-14",
+      "Asa 5.19-23"
+     ]
+    },
+    {
+     "date": "2027-03-23",
+     "name": "Talata Masina",
+     "season": "",
+     "readings": [
+      "2Tan 32.16-23",
+      "Mar 11.15-17",
+      "Jod 1-7"
+     ],
+     "alahady": false,
+     "ref": "Mar 11.15-17",
+     "boky": "Mar",
+     "toko": 11,
+     "andininy_voalohany": 15,
+     "andininy_farany": 17,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 11.15-17",
+     "mitovy": true,
+     "perikopa_source": [
+      "2Tan 32.16-23",
+      "Mar 11.15-17",
+      "Jod 1-7"
+     ]
+    },
+    {
+     "date": "2027-03-24",
+     "name": "Alarobia Masina",
+     "season": "",
+     "readings": [
+      "2Mpan 13.4-7",
+      "Mar 11.18-25",
+      "Asa 13.16-25"
+     ],
+     "alahady": false,
+     "ref": "Mar 11.18-25",
+     "boky": "Mar",
+     "toko": 11,
+     "andininy_voalohany": 18,
+     "andininy_farany": 25,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 11.18-25",
+     "mitovy": true,
+     "perikopa_source": [
+      "2Mpan 13.4-7",
+      "Mar 11.18-25",
+      "Asa 13.16-25"
+     ]
+    },
+    {
+     "date": "2027-03-25",
+     "name": "Alakamisy Masina",
+     "season": "",
+     "readings": [
+      "Isa 53.7-9",
+      "Mar 14.17-25",
+      "Rom 3.21-26"
+     ],
+     "alahady": false,
+     "ref": "Mar 14.17-25",
+     "boky": "Mar",
+     "toko": 14,
+     "andininy_voalohany": 17,
+     "andininy_farany": 25,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 14.17-25",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 53.7-9",
+      "Mar 14.17-25",
+      "Rom 3.21-26"
+     ]
+    },
+    {
+     "date": "2027-03-26",
+     "name": "Zoma Masina",
+     "season": "",
+     "readings": [
+      "Sal 69.13-21",
+      "Mar 15.33-41",
+      "Heb 7.20-28"
+     ],
+     "alahady": false,
+     "ref": "Mar 15.33-41",
+     "boky": "Mar",
+     "toko": 15,
+     "andininy_voalohany": 33,
+     "andininy_farany": 41,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 15.33-41",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 69.13-21",
+      "Mar 15.33-41",
+      "Heb 7.20-28"
+     ]
+    },
+    {
+     "date": "2027-03-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 53.7-9"
+     ],
+     "alahady": false,
+     "ref": "Isa 53.7-9",
+     "boky": "Isa",
+     "toko": 53,
+     "andininy_voalohany": 7,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-03-28",
+     "name": "Paska",
+     "season": "",
+     "readings": [
+      "Hos 13.14-15",
+      "Mar 16.1-8",
+      "Apo 1.17-20"
+     ],
+     "alahady": true,
+     "ref": "Hos 13.14-15",
+     "boky": "Hos",
+     "toko": 13,
+     "andininy_voalohany": 14,
+     "andininy_farany": 15,
+     "fanamarihana": null,
+     "mofonaina_androany": "Hos 13.14-15",
+     "mitovy": true,
+     "perikopa_source": [
+      "Hos 13.14-15",
+      "Mar 16.1-8",
+      "Apo 1.17-20"
+     ]
+    },
+    {
+     "date": "2027-03-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 11.15-19"
+     ],
+     "alahady": false,
+     "ref": "Apo 11.15-19",
+     "boky": "Apo",
+     "toko": 11,
+     "andininy_voalohany": 15,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-03-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 16.1-8"
+     ],
+     "alahady": false,
+     "ref": "Mar 16.1-8",
+     "boky": "Mar",
+     "toko": 16,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-03-31",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 1.17-20"
+     ],
+     "alahady": false,
+     "ref": "Apo 1.17-20",
+     "boky": "Apo",
+     "toko": 1,
+     "andininy_voalohany": 17,
+     "andininy_farany": 20
+    }
+   ]
+  },
+  {
+   "month_name": "Aprily",
+   "theme": "Kristy miasa, ka mampandresy ny mino",
+   "isa": 4,
+   "tsianjery": {
+    "teny": "Kanefa amin'izany rehetra izany dia manoatra noho ny mpandresy isika amin'ny alalan'Ilay tia antsika.",
+    "ref": "Rom 8.37"
+   },
+   "days": [
+    {
+     "date": "2027-04-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 9.19-27"
+     ],
+     "alahady": false,
+     "ref": "Mar 9.19-27",
+     "boky": "Mar",
+     "toko": 9,
+     "andininy_voalohany": 19,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-04-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 14.26-31"
+     ],
+     "alahady": false,
+     "ref": "Eks 14.26-31",
+     "boky": "Eks",
+     "toko": 14,
+     "andininy_voalohany": 26,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-04-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Fil 4.10-14"
+     ],
+     "alahady": false,
+     "ref": "Fil 4.10-14",
+     "boky": "Fil",
+     "toko": 4,
+     "andininy_voalohany": 10,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-04-04",
+     "name": "Alahady I manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "Eks 12.29-36",
+      "Lio 9.21-27",
+      "2Kor 6.11-18"
+     ],
+     "alahady": true,
+     "ref": "Lio 9.21-27",
+     "boky": "Lio",
+     "toko": 9,
+     "andininy_voalohany": 21,
+     "andininy_farany": 27,
+     "fanamarihana": "AFIFAB FJKM",
+     "mofonaina_androany": "Lio 9.21-27",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eks 12.29-36",
+      "Lio 9.21-27",
+      "2Kor 6.11-18"
+     ]
+    },
+    {
+     "date": "2027-04-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 20.1-4"
+     ],
+     "alahady": false,
+     "ref": "Deo 20.1-4",
+     "boky": "Deo",
+     "toko": 20,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-04-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 17.14-21"
+     ],
+     "alahady": false,
+     "ref": "Mat 17.14-21",
+     "boky": "Mat",
+     "toko": 17,
+     "andininy_voalohany": 14,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-04-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 12.29-36"
+     ],
+     "alahady": false,
+     "ref": "Eks 12.29-36",
+     "boky": "Eks",
+     "toko": 12,
+     "andininy_voalohany": 29,
+     "andininy_farany": 36
+    },
+    {
+     "date": "2027-04-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 15.1-8"
+     ],
+     "alahady": false,
+     "ref": "Jao 15.1-8",
+     "boky": "Jao",
+     "toko": 15,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-04-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Kor 6.11-18"
+     ],
+     "alahady": false,
+     "ref": "2Kor 6.11-18",
+     "boky": "2Kor",
+     "toko": 6,
+     "andininy_voalohany": 11,
+     "andininy_farany": 18
+    },
+    {
+     "date": "2027-04-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 8.31-38"
+     ],
+     "alahady": false,
+     "ref": "Jao 8.31-38",
+     "boky": "Jao",
+     "toko": 8,
+     "andininy_voalohany": 31,
+     "andininy_farany": 38
+    },
+    {
+     "date": "2027-04-11",
+     "name": "Alahady II manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "Mpits 5.24-27",
+      "Lio 7.36-50",
+      "1Pet 3.1-7"
+     ],
+     "alahady": true,
+     "ref": "1Pet 3.1-7",
+     "boky": "1Pet",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7,
+     "fanamarihana": "DORKASY FJKM",
+     "mofonaina_androany": "1Pet 3.1-7",
+     "mitovy": true,
+     "perikopa_source": [
+      "Mpits 5.24-27",
+      "Lio 7.36-50",
+      "1Pet 3.1-7"
+     ]
+    },
+    {
+     "date": "2027-04-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tan 20.13-17"
+     ],
+     "alahady": false,
+     "ref": "2Tan 20.13-17",
+     "boky": "2Tan",
+     "toko": 20,
+     "andininy_voalohany": 13,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-04-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 7.36-50"
+     ],
+     "alahady": false,
+     "ref": "Lio 7.36-50",
+     "boky": "Lio",
+     "toko": 7,
+     "andininy_voalohany": 36,
+     "andininy_farany": 50
+    },
+    {
+     "date": "2027-04-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 8.31-39"
+     ],
+     "alahady": false,
+     "ref": "Rom 8.31-39",
+     "boky": "Rom",
+     "toko": 8,
+     "andininy_voalohany": 31,
+     "andininy_farany": 39
+    },
+    {
+     "date": "2027-04-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mpits 5.24-27"
+     ],
+     "alahady": false,
+     "ref": "Mpits 5.24-27",
+     "boky": "Mpits",
+     "toko": 5,
+     "andininy_voalohany": 24,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-04-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 22.31-34"
+     ],
+     "alahady": false,
+     "ref": "Lio 22.31-34",
+     "boky": "Lio",
+     "toko": 22,
+     "andininy_voalohany": 31,
+     "andininy_farany": 34
+    },
+    {
+     "date": "2027-04-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 18.28-36"
+     ],
+     "alahady": false,
+     "ref": "Sal 18.28-36",
+     "boky": "Sal",
+     "toko": 18,
+     "andininy_voalohany": 28,
+     "andininy_farany": 36
+    },
+    {
+     "date": "2027-04-18",
+     "name": "Alahady III manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "Deo 3.1-7",
+      "Lio 18.35-43",
+      "Apo 12.7-12"
+     ],
+     "alahady": true,
+     "ref": "Lio 10.17-20",
+     "boky": "Lio",
+     "toko": 10,
+     "andininy_voalohany": 17,
+     "andininy_farany": 20,
+     "fanamarihana": null,
+     "mofonaina_androany": "Lio 10.17-20",
+     "mitovy": false,
+     "perikopa_source": [
+      "Deo 3.1-7",
+      "Lio 18.35-43",
+      "Apo 12.7-12"
+     ]
+    },
+    {
+     "date": "2027-04-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 3.1-7"
+     ],
+     "alahady": false,
+     "ref": "Deo 3.1-7",
+     "boky": "Deo",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-04-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 15.54-58"
+     ],
+     "alahady": false,
+     "ref": "1Kor 15.54-58",
+     "boky": "1Kor",
+     "toko": 15,
+     "andininy_voalohany": 54,
+     "andininy_farany": 58
+    },
+    {
+     "date": "2027-04-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 18.35-43"
+     ],
+     "alahady": false,
+     "ref": "Lio 18.35-43",
+     "boky": "Lio",
+     "toko": 18,
+     "andininy_voalohany": 35,
+     "andininy_farany": 43
+    },
+    {
+     "date": "2027-04-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mal 1.1-5"
+     ],
+     "alahady": false,
+     "ref": "Mal 1.1-5",
+     "boky": "Mal",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-04-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 12.7-12"
+     ],
+     "alahady": false,
+     "ref": "Apo 12.7-12",
+     "boky": "Apo",
+     "toko": 12,
+     "andininy_voalohany": 7,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-04-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 5.1-13"
+     ],
+     "alahady": false,
+     "ref": "Jao 5.1-13",
+     "boky": "Jao",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-04-25",
+     "name": "Alahady IV manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "Sal 146.1-10",
+      "Jao 7.37-44",
+      "Heb 1.1-4"
+     ],
+     "alahady": true,
+     "ref": "Sal 146.1-10",
+     "boky": "Sal",
+     "toko": 146,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10,
+     "fanamarihana": "Asa TOPAZA",
+     "mofonaina_androany": "Sal 146.1-10",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 146.1-10",
+      "Jao 7.37-44",
+      "Heb 1.1-4"
+     ]
+    },
+    {
+     "date": "2027-04-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Jao 5.1-5"
+     ],
+     "alahady": false,
+     "ref": "1Jao 5.1-5",
+     "boky": "1Jao",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-04-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 7.37-44"
+     ],
+     "alahady": false,
+     "ref": "Jao 7.37-44",
+     "boky": "Jao",
+     "toko": 7,
+     "andininy_voalohany": 37,
+     "andininy_farany": 44
+    },
+    {
+     "date": "2027-04-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 44.4-8"
+     ],
+     "alahady": false,
+     "ref": "Sal 44.4-8",
+     "boky": "Sal",
+     "toko": 44,
+     "andininy_voalohany": 4,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-04-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 1.1-4"
+     ],
+     "alahady": false,
+     "ref": "Heb 1.1-4",
+     "boky": "Heb",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-04-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Zak 14.12-15"
+     ],
+     "alahady": false,
+     "ref": "Zak 14.12-15",
+     "boky": "Zak",
+     "toko": 14,
+     "andininy_voalohany": 12,
+     "andininy_farany": 15
+    }
+   ]
+  },
+  {
+   "month_name": "Mey",
+   "theme": "Kristy mampiaina araka ny Fanahy Masina",
+   "isa": 5,
+   "tsianjery": {
+    "teny": "Fa ny fihevitry ny nofo dia fahafatesana; fa ny fihevitry ny Fanahy kosa fiainana, sy fiadanana.",
+    "ref": "Rom 8.6"
+   },
+   "days": [
+    {
+     "date": "2027-05-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 10.11-15"
+     ],
+     "alahady": false,
+     "ref": "Mat 10.11-15",
+     "boky": "Mat",
+     "toko": 10,
+     "andininy_voalohany": 11,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-05-02",
+     "name": "Alahady V manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "Eze 37.10-14",
+      "Jao 16.16-24",
+      "Asa 1.1-5"
+     ],
+     "alahady": true,
+     "ref": "Tit 2.6-15",
+     "boky": "Tit",
+     "toko": 2,
+     "andininy_voalohany": 6,
+     "andininy_farany": 15,
+     "fanamarihana": null,
+     "mofonaina_androany": "Tit 2.6-15",
+     "mitovy": false,
+     "perikopa_source": [
+      "Eze 37.10-14",
+      "Jao 16.16-24",
+      "Asa 1.1-5"
+     ]
+    },
+    {
+     "date": "2027-05-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eze 37.10-14"
+     ],
+     "alahady": false,
+     "ref": "Eze 37.10-14",
+     "boky": "Eze",
+     "toko": 37,
+     "andininy_voalohany": 10,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-05-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Efe 4.7-10"
+     ],
+     "alahady": false,
+     "ref": "Efe 4.7-10",
+     "boky": "Efe",
+     "toko": 4,
+     "andininy_voalohany": 7,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-05-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 16.16-24"
+     ],
+     "alahady": false,
+     "ref": "Jao 16.16-24",
+     "boky": "Jao",
+     "toko": 16,
+     "andininy_voalohany": 16,
+     "andininy_farany": 24
+    },
+    {
+     "date": "2027-05-06",
+     "name": "Andro niakarana",
+     "season": "",
+     "readings": [
+      "2Mpan 2.9-14",
+      "Jao 3.9-16",
+      "Efe 4.7-10"
+     ],
+     "alahady": false,
+     "ref": "Asa 1.1-5",
+     "boky": "Asa",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5,
+     "fanamarihana": null,
+     "mofonaina_androany": "Asa 1.1-5",
+     "mitovy": false,
+     "perikopa_source": [
+      "2Mpan 2.9-14",
+      "Jao 3.9-16",
+      "Efe 4.7-10"
+     ]
+    },
+    {
+     "date": "2027-05-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 3.9-15"
+     ],
+     "alahady": false,
+     "ref": "Jao 3.9-15",
+     "boky": "Jao",
+     "toko": 3,
+     "andininy_voalohany": 9,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-05-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Mpan 2.9-14"
+     ],
+     "alahady": false,
+     "ref": "2Mpan 2.9-14",
+     "boky": "2Mpan",
+     "toko": 2,
+     "andininy_voalohany": 9,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-05-09",
+     "name": "Alahady VI manaraka ny Paska",
+     "season": "",
+     "readings": [
+      "1Sam 26.13-25",
+      "Mat 10.5-10",
+      "Rom 8.5-11"
+     ],
+     "alahady": true,
+     "ref": "1Sam 16.13-25",
+     "boky": "1Sam",
+     "toko": 16,
+     "andininy_voalohany": 13,
+     "andininy_farany": 25,
+     "fanamarihana": "Sampana Lehilahy Kristiana FJKM",
+     "mofonaina_androany": "1Sam 16.13-25",
+     "mitovy": false,
+     "perikopa_source": [
+      "1Sam 26.13-25",
+      "Mat 10.5-10",
+      "Rom 8.5-11"
+     ]
+    },
+    {
+     "date": "2027-05-10",
+     "name": "Alatsinain'ny Fanahy Masina",
+     "season": "",
+     "readings": [
+      "Sal 104.24-35",
+      "Mat 11.28-30",
+      "Heb 2.1-4"
+     ],
+     "alahady": false,
+     "ref": "Mat 11.28-30",
+     "boky": "Mat",
+     "toko": 11,
+     "andininy_voalohany": 28,
+     "andininy_farany": 30,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 11.28-30",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 104.24-35",
+      "Mat 11.28-30",
+      "Heb 2.1-4"
+     ]
+    },
+    {
+     "date": "2027-05-11",
+     "name": "Talatan'ny Fanahy Masina",
+     "season": "",
+     "readings": [
+      "Eze 2.1-10",
+      "Mat 8.18-22",
+      "1Kor 6.12-20"
+     ],
+     "alahady": false,
+     "ref": "Eze 2.1-10",
+     "boky": "Eze",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10,
+     "fanamarihana": null,
+     "mofonaina_androany": "Eze 2.1-10",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eze 2.1-10",
+      "Mat 8.18-22",
+      "1Kor 6.12-20"
+     ]
+    },
+    {
+     "date": "2027-05-12",
+     "name": "Alarobian'ny Fanahy Masina",
+     "season": "",
+     "readings": [
+      "Deo 34.5-12",
+      "Mat 5.1-12",
+      "Jak 4.4-10"
+     ],
+     "alahady": false,
+     "ref": "Mat 5.1-12",
+     "boky": "Mat",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 12,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 5.1-12",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 34.5-12",
+      "Mat 5.1-12",
+      "Jak 4.4-10"
+     ]
+    },
+    {
+     "date": "2027-05-13",
+     "name": "Alakamisin'ny Fanahy Masina",
+     "season": "",
+     "readings": [
+      "Jer 17.19-27",
+      "Mat 12.31-32",
+      "Tit 2.6-15"
+     ],
+     "alahady": false,
+     "ref": "Deo 34.5-12",
+     "boky": "Deo",
+     "toko": 34,
+     "andininy_voalohany": 5,
+     "andininy_farany": 12,
+     "fanamarihana": null,
+     "mofonaina_androany": "Deo 34.5-12",
+     "mitovy": false,
+     "perikopa_source": [
+      "Jer 17.19-27",
+      "Mat 12.31-32",
+      "Tit 2.6-15"
+     ]
+    },
+    {
+     "date": "2027-05-14",
+     "name": "Zoman'ny Fanahy Masina",
+     "season": "",
+     "readings": [
+      "Nom 11.16-25",
+      "Mat 22.41-46",
+      "Rom 14.12-18"
+     ],
+     "alahady": false,
+     "ref": "Mat 22.41-46",
+     "boky": "Mat",
+     "toko": 22,
+     "andininy_voalohany": 41,
+     "andininy_farany": 46,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 22.41-46",
+     "mitovy": true,
+     "perikopa_source": [
+      "Nom 11.16-25",
+      "Mat 22.41-46",
+      "Rom 14.12-18"
+     ]
+    },
+    {
+     "date": "2027-05-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 2.1-4"
+     ],
+     "alahady": false,
+     "ref": "Heb 2.1-4",
+     "boky": "Heb",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-05-16",
+     "name": "Pentekosta",
+     "season": "",
+     "readings": [
+      "Joe 3.1-5",
+      "Jao 14.15-17",
+      "Asa 10.44-48"
+     ],
+     "alahady": true,
+     "ref": "Asa 10.44-48",
+     "boky": "Asa",
+     "toko": 10,
+     "andininy_voalohany": 44,
+     "andininy_farany": 48,
+     "fanamarihana": null,
+     "mofonaina_androany": "Asa 10.44-48",
+     "mitovy": true,
+     "perikopa_source": [
+      "Joe 3.1-5",
+      "Jao 14.15-17",
+      "Asa 10.44-48"
+     ]
+    },
+    {
+     "date": "2027-05-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 17.19-27"
+     ],
+     "alahady": false,
+     "ref": "Jer 17.19-27",
+     "boky": "Jer",
+     "toko": 17,
+     "andininy_voalohany": 19,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-05-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 14.15-17"
+     ],
+     "alahady": false,
+     "ref": "Jao 14.15-17",
+     "boky": "Jao",
+     "toko": 14,
+     "andininy_voalohany": 15,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-05-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 104.24-35"
+     ],
+     "alahady": false,
+     "ref": "Sal 104.24-35",
+     "boky": "Sal",
+     "toko": 104,
+     "andininy_voalohany": 24,
+     "andininy_farany": 35
+    },
+    {
+     "date": "2027-05-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jak 4.4-10"
+     ],
+     "alahady": false,
+     "ref": "Jak 4.4-10",
+     "boky": "Jak",
+     "toko": 4,
+     "andininy_voalohany": 4,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-05-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Joe 3.1-5"
+     ],
+     "alahady": false,
+     "ref": "Joe 3.1-5",
+     "boky": "Joe",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-05-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 12.31-32"
+     ],
+     "alahady": false,
+     "ref": "Mat 12.31-32",
+     "boky": "Mat",
+     "toko": 12,
+     "andininy_voalohany": 31,
+     "andininy_farany": 32
+    },
+    {
+     "date": "2027-05-23",
+     "name": "Alahady Trinite",
+     "season": "",
+     "readings": [
+      "Joe 1.10-20",
+      "Jao 1.32-34",
+      "Asa 4.27-31"
+     ],
+     "alahady": true,
+     "ref": "Rom 8.5-11",
+     "boky": "Rom",
+     "toko": 8,
+     "andininy_voalohany": 5,
+     "andininy_farany": 11,
+     "fanamarihana": "Mpiasa Foibe FJKM",
+     "mofonaina_androany": "Rom 8.5-11",
+     "mitovy": false,
+     "perikopa_source": [
+      "Joe 1.10-20",
+      "Jao 1.32-34",
+      "Asa 4.27-31"
+     ]
+    },
+    {
+     "date": "2027-05-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Joe 1.10-20"
+     ],
+     "alahady": false,
+     "ref": "Joe 1.10-20",
+     "boky": "Joe",
+     "toko": 1,
+     "andininy_voalohany": 10,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-05-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 1.32-34"
+     ],
+     "alahady": false,
+     "ref": "Jao 1.32-34",
+     "boky": "Jao",
+     "toko": 1,
+     "andininy_voalohany": 32,
+     "andininy_farany": 34
+    },
+    {
+     "date": "2027-05-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Nom 11.16-25"
+     ],
+     "alahady": false,
+     "ref": "Nom 11.16-25",
+     "boky": "Nom",
+     "toko": 11,
+     "andininy_voalohany": 16,
+     "andininy_farany": 25
+    },
+    {
+     "date": "2027-05-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 4.27-31"
+     ],
+     "alahady": false,
+     "ref": "Asa 4.27-31",
+     "boky": "Asa",
+     "toko": 4,
+     "andininy_voalohany": 27,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-05-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 44.1-5"
+     ],
+     "alahady": false,
+     "ref": "Isa 44.1-5",
+     "boky": "Isa",
+     "toko": 44,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-05-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 12.35-37"
+     ],
+     "alahady": false,
+     "ref": "Mar 12.35-37",
+     "boky": "Mar",
+     "toko": 12,
+     "andininy_voalohany": 35,
+     "andininy_farany": 37
+    },
+    {
+     "date": "2027-05-30",
+     "name": "Alahady I manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Ton 6.8-12",
+      "Mar 12.35-37",
+      "Kol 1.9-14"
+     ],
+     "alahady": true,
+     "ref": "Kol 1.9-14",
+     "boky": "Kol",
+     "toko": 1,
+     "andininy_voalohany": 9,
+     "andininy_farany": 14,
+     "fanamarihana": null,
+     "mofonaina_androany": "Kol 1.9-14",
+     "mitovy": true,
+     "perikopa_source": [
+      "Ton 6.8-12",
+      "Mar 12.35-37",
+      "Kol 1.9-14"
+     ]
+    },
+    {
+     "date": "2027-05-31",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Ton 6.8-12"
+     ],
+     "alahady": false,
+     "ref": "Ton 6.8-12",
+     "boky": "Ton",
+     "toko": 6,
+     "andininy_voalohany": 8,
+     "andininy_farany": 12
+    }
+   ]
+  },
+  {
+   "month_name": "Jona",
+   "theme": "Kristy miasa ho an'ny firenena sy ny vahoaka",
+   "isa": 6,
+   "tsianjery": {
+    "teny": "Manajà ny olona rehetra. Tiava ny rahalahy. Matahora an'Andriamanitra. Manajà ny mpanjaka.",
+    "ref": "1Pet 2.17"
+   },
+   "days": [
+    {
+     "date": "2027-06-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 9.5-7"
+     ],
+     "alahady": false,
+     "ref": "Isa 9.5-7",
+     "boky": "Isa",
+     "toko": 9,
+     "andininy_voalohany": 5,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-06-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 6.30-44"
+     ],
+     "alahady": false,
+     "ref": "Mar 6.30-44",
+     "boky": "Mar",
+     "toko": 6,
+     "andininy_voalohany": 30,
+     "andininy_farany": 44
+    },
+    {
+     "date": "2027-06-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 1.68-75"
+     ],
+     "alahady": false,
+     "ref": "Lio 1.68-75",
+     "boky": "Lio",
+     "toko": 1,
+     "andininy_voalohany": 68,
+     "andininy_farany": 75
+    },
+    {
+     "date": "2027-06-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 1.1-8"
+     ],
+     "alahady": false,
+     "ref": "Jer 1.1-8",
+     "boky": "Jer",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-06-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 13.1-5"
+     ],
+     "alahady": false,
+     "ref": "Lio 13.1-5",
+     "boky": "Lio",
+     "toko": 13,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-06-06",
+     "name": "Alahady II manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Gen 22.15-19",
+      "Jao 6.52-59",
+      "Asa 3.25-26"
+     ],
+     "alahady": true,
+     "ref": "Gen 22.15-19",
+     "boky": "Gen",
+     "toko": 22,
+     "andininy_voalohany": 15,
+     "andininy_farany": 19,
+     "fanamarihana": null,
+     "mofonaina_androany": "Gen 22.15-19",
+     "mitovy": true,
+     "perikopa_source": [
+      "Gen 22.15-19",
+      "Jao 6.52-59",
+      "Asa 3.25-26"
+     ]
+    },
+    {
+     "date": "2027-06-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gal 3.6-9"
+     ],
+     "alahady": false,
+     "ref": "Gal 3.6-9",
+     "boky": "Gal",
+     "toko": 3,
+     "andininy_voalohany": 6,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-06-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 6.52-59"
+     ],
+     "alahady": false,
+     "ref": "Jao 6.52-59",
+     "boky": "Jao",
+     "toko": 6,
+     "andininy_voalohany": 52,
+     "andininy_farany": 59
+    },
+    {
+     "date": "2027-06-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Dan 2.19-23"
+     ],
+     "alahady": false,
+     "ref": "Dan 2.19-23",
+     "boky": "Dan",
+     "toko": 2,
+     "andininy_voalohany": 19,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-06-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 3.25-26"
+     ],
+     "alahady": false,
+     "ref": "Asa 3.25-26",
+     "boky": "Asa",
+     "toko": 3,
+     "andininy_voalohany": 25,
+     "andininy_farany": 26
+    },
+    {
+     "date": "2027-06-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 7.31-37"
+     ],
+     "alahady": false,
+     "ref": "Mar 7.31-37",
+     "boky": "Mar",
+     "toko": 7,
+     "andininy_voalohany": 31,
+     "andininy_farany": 37
+    },
+    {
+     "date": "2027-06-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Amo 9.7-10"
+     ],
+     "alahady": false,
+     "ref": "Amo 9.7-10",
+     "boky": "Amo",
+     "toko": 9,
+     "andininy_voalohany": 7,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-06-13",
+     "name": "Alahady III manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Oha 4.1-9",
+      "Mat 6.31-34",
+      "1Pet 2.11-17"
+     ],
+     "alahady": true,
+     "ref": "Jao 3.16-21",
+     "boky": "Jao",
+     "toko": 3,
+     "andininy_voalohany": 16,
+     "andininy_farany": 21,
+     "fanamarihana": "SEKOLY FJKM",
+     "mofonaina_androany": "Jao 3.16-21",
+     "mitovy": false,
+     "perikopa_source": [
+      "Oha 4.1-9",
+      "Mat 6.31-34",
+      "1Pet 2.11-17"
+     ]
+    },
+    {
+     "date": "2027-06-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 4.1-9"
+     ],
+     "alahady": false,
+     "ref": "Oha 4.1-9",
+     "boky": "Oha",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-06-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 17.8-15"
+     ],
+     "alahady": false,
+     "ref": "Eks 17.8-15",
+     "boky": "Eks",
+     "toko": 17,
+     "andininy_voalohany": 8,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-06-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 6.31-34"
+     ],
+     "alahady": false,
+     "ref": "Mat 6.31-34",
+     "boky": "Mat",
+     "toko": 6,
+     "andininy_voalohany": 31,
+     "andininy_farany": 34
+    },
+    {
+     "date": "2027-06-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 19.1-6"
+     ],
+     "alahady": false,
+     "ref": "Eks 19.1-6",
+     "boky": "Eks",
+     "toko": 19,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-06-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Pet 2.11-17"
+     ],
+     "alahady": false,
+     "ref": "1Pet 2.11-17",
+     "boky": "1Pet",
+     "toko": 2,
+     "andininy_voalohany": 11,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-06-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gen 12.1-3"
+     ],
+     "alahady": false,
+     "ref": "Gen 12.1-3",
+     "boky": "Gen",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 3
+    },
+    {
+     "date": "2027-06-20",
+     "name": "Alahady IV manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Lev 10.8-11",
+      "Lio 21.34-36",
+      "Efe 5.15-21"
+     ],
+     "alahady": true,
+     "ref": "Lio 21.34-36",
+     "boky": "Lio",
+     "toko": 21,
+     "andininy_voalohany": 34,
+     "andininy_farany": 36,
+     "fanamarihana": "Sampana Vokovoko Manga FJKM",
+     "mofonaina_androany": "Lio 21.34-36",
+     "mitovy": true,
+     "perikopa_source": [
+      "Lev 10.8-11",
+      "Lio 21.34-36",
+      "Efe 5.15-21"
+     ]
+    },
+    {
+     "date": "2027-06-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 17.22-31"
+     ],
+     "alahady": false,
+     "ref": "Asa 17.22-31",
+     "boky": "Asa",
+     "toko": 17,
+     "andininy_voalohany": 22,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-06-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 70.1-5"
+     ],
+     "alahady": false,
+     "ref": "Sal 70.1-5",
+     "boky": "Sal",
+     "toko": 70,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-06-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Efe 5.15-21"
+     ],
+     "alahady": false,
+     "ref": "Efe 5.15-21",
+     "boky": "Efe",
+     "toko": 5,
+     "andininy_voalohany": 15,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-06-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 2.29-35"
+     ],
+     "alahady": false,
+     "ref": "Lio 2.29-35",
+     "boky": "Lio",
+     "toko": 2,
+     "andininy_voalohany": 29,
+     "andininy_farany": 35
+    },
+    {
+     "date": "2027-06-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 2.1-7"
+     ],
+     "alahady": false,
+     "ref": "1Tim 2.1-7",
+     "boky": "1Tim",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-06-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lev 10.8-11"
+     ],
+     "alahady": false,
+     "ref": "Lev 10.8-11",
+     "boky": "Lev",
+     "toko": 10,
+     "andininy_voalohany": 8,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-06-27",
+     "name": "Alahady V manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Sal 9.7-12",
+      "Jao 15.1-8",
+      "1Pet 5.1-9"
+     ],
+     "alahady": true,
+     "ref": "Mat 28.16-20",
+     "boky": "Mat",
+     "toko": 28,
+     "andininy_voalohany": 16,
+     "andininy_farany": 20,
+     "fanamarihana": "Aumonerie Nationale",
+     "mofonaina_androany": "Mat 28.16-20",
+     "mitovy": false,
+     "perikopa_source": [
+      "Sal 9.7-12",
+      "Jao 15.1-8",
+      "1Pet 5.1-9"
+     ]
+    },
+    {
+     "date": "2027-06-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 9.7-12"
+     ],
+     "alahady": false,
+     "ref": "Sal 9.7-12",
+     "boky": "Sal",
+     "toko": 9,
+     "andininy_voalohany": 7,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-06-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Pet 5.1-9"
+     ],
+     "alahady": false,
+     "ref": "1Pet 5.1-9",
+     "boky": "1Pet",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-06-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 15.9-16"
+     ],
+     "alahady": false,
+     "ref": "Jao 15.9-16",
+     "boky": "Jao",
+     "toko": 15,
+     "andininy_voalohany": 9,
+     "andininy_farany": 16
+    }
+   ]
+  },
+  {
+   "month_name": "Jolay",
+   "theme": "Kristiana mpiara-miasa amin'ny Tompo",
+   "isa": 7,
+   "tsianjery": {
+    "teny": "Koa mahereza sy matanjaha; aza matahotra na mivadi-po, fa momba anao Jehovah Andriamanitrao amin'izay rehetra alehana.",
+    "ref": "Jos 1.9"
+   },
+   "days": [
+    {
+     "date": "2027-07-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 3.1-12"
+     ],
+     "alahady": false,
+     "ref": "Eks 3.1-12",
+     "boky": "Eks",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-07-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tes 5.14-15"
+     ],
+     "alahady": false,
+     "ref": "1Tes 5.14-15",
+     "boky": "1Tes",
+     "toko": 5,
+     "andininy_voalohany": 14,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-07-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 18.24-28"
+     ],
+     "alahady": false,
+     "ref": "Asa 18.24-28",
+     "boky": "Asa",
+     "toko": 18,
+     "andininy_voalohany": 24,
+     "andininy_farany": 28
+    },
+    {
+     "date": "2027-07-04",
+     "name": "Alahady VI manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "1Tan 23.1-5",
+      "Mat 10.1-10",
+      "1Kor 12.27-31"
+     ],
+     "alahady": true,
+     "ref": "1Tan 23.1-5",
+     "boky": "1Tan",
+     "toko": 23,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5,
+     "fanamarihana": null,
+     "mofonaina_androany": "1Tan 23.1-5",
+     "mitovy": true,
+     "perikopa_source": [
+      "1Tan 23.1-5",
+      "Mat 10.1-10",
+      "1Kor 12.27-31"
+     ]
+    },
+    {
+     "date": "2027-07-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tim 4.1-2"
+     ],
+     "alahady": false,
+     "ref": "2Tim 4.1-2",
+     "boky": "2Tim",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 2
+    },
+    {
+     "date": "2027-07-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 10.1-10"
+     ],
+     "alahady": false,
+     "ref": "Mat 10.1-10",
+     "boky": "Mat",
+     "toko": 10,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-07-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Hag 1.1-15"
+     ],
+     "alahady": false,
+     "ref": "Hag 1.1-15",
+     "boky": "Hag",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-07-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jos 24.14-15"
+     ],
+     "alahady": false,
+     "ref": "Jos 24.14-15",
+     "boky": "Jos",
+     "toko": 24,
+     "andininy_voalohany": 14,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-07-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 12.27-31"
+     ],
+     "alahady": false,
+     "ref": "1Kor 12.27-31",
+     "boky": "1Kor",
+     "toko": 12,
+     "andininy_voalohany": 27,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-07-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eks 31.1-11"
+     ],
+     "alahady": false,
+     "ref": "Eks 31.1-11",
+     "boky": "Eks",
+     "toko": 31,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-07-11",
+     "name": "Alahady VII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Mpito 11.9-10",
+      "Jao 15.11-16",
+      "1Tim 4.6-12"
+     ],
+     "alahady": true,
+     "ref": "Lio 10.1-12",
+     "boky": "Lio",
+     "toko": 10,
+     "andininy_voalohany": 1,
+     "andininy_farany": 12,
+     "fanamarihana": "Sampana Tanora Kristiana",
+     "mofonaina_androany": "Lio 10.1-12",
+     "mitovy": false,
+     "perikopa_source": [
+      "Mpito 11.9-10",
+      "Jao 15.11-16",
+      "1Tim 4.6-12"
+     ]
+    },
+    {
+     "date": "2027-07-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Pet 4.7-11"
+     ],
+     "alahady": false,
+     "ref": "1Pet 4.7-11",
+     "boky": "1Pet",
+     "toko": 4,
+     "andininy_voalohany": 7,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-07-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mpito 11.9-10"
+     ],
+     "alahady": false,
+     "ref": "Mpito 11.9-10",
+     "boky": "Mpito",
+     "toko": 11,
+     "andininy_voalohany": 9,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-07-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Kor 6.1-2"
+     ],
+     "alahady": false,
+     "ref": "2Kor 6.1-2",
+     "boky": "2Kor",
+     "toko": 6,
+     "andininy_voalohany": 1,
+     "andininy_farany": 2
+    },
+    {
+     "date": "2027-07-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 4.6-12"
+     ],
+     "alahady": false,
+     "ref": "1Tim 4.6-12",
+     "boky": "1Tim",
+     "toko": 4,
+     "andininy_voalohany": 6,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-07-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Zak 4.1-10"
+     ],
+     "alahady": false,
+     "ref": "Zak 4.1-10",
+     "boky": "Zak",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-07-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Sam 3.15-21"
+     ],
+     "alahady": false,
+     "ref": "1Sam 3.15-21",
+     "boky": "1Sam",
+     "toko": 3,
+     "andininy_voalohany": 15,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-07-18",
+     "name": "Alahady VIII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Nom 16.23-35",
+      "Lio 10.1-12",
+      "1Kor 14.12-19"
+     ],
+     "alahady": true,
+     "ref": "1Kor 14.12-19",
+     "boky": "1Kor",
+     "toko": 14,
+     "andininy_voalohany": 12,
+     "andininy_farany": 19,
+     "fanamarihana": "Sampana Fivondronana Laika",
+     "mofonaina_androany": "1Kor 14.12-19",
+     "mitovy": true,
+     "perikopa_source": [
+      "Nom 16.23-35",
+      "Lio 10.1-12",
+      "1Kor 14.12-19"
+     ]
+    },
+    {
+     "date": "2027-07-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Ezr 4.1-5"
+     ],
+     "alahady": false,
+     "ref": "Ezr 4.1-5",
+     "boky": "Ezr",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-07-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Nom 16.23-35"
+     ],
+     "alahady": false,
+     "ref": "Nom 16.23-35",
+     "boky": "Nom",
+     "toko": 16,
+     "andininy_voalohany": 23,
+     "andininy_farany": 35
+    },
+    {
+     "date": "2027-07-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 3.5-9"
+     ],
+     "alahady": false,
+     "ref": "1Kor 3.5-9",
+     "boky": "1Kor",
+     "toko": 3,
+     "andininy_voalohany": 5,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-07-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Neh 4.1-8"
+     ],
+     "alahady": false,
+     "ref": "Neh 4.1-8",
+     "boky": "Neh",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-07-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Kor 6.1-10"
+     ],
+     "alahady": false,
+     "ref": "2Kor 6.1-10",
+     "boky": "2Kor",
+     "toko": 6,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-07-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 127.1-2"
+     ],
+     "alahady": false,
+     "ref": "Sal 127.1-2",
+     "boky": "Sal",
+     "toko": 127,
+     "andininy_voalohany": 1,
+     "andininy_farany": 2
+    },
+    {
+     "date": "2027-07-25",
+     "name": "Alahady IX manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Jos 1.1-9",
+      "Jao 14.12-14",
+      "Asa 13.1-5"
+     ],
+     "alahady": true,
+     "ref": "1Sam 16.14-23",
+     "boky": "1Sam",
+     "toko": 16,
+     "andininy_voalohany": 14,
+     "andininy_farany": 23,
+     "fanamarihana": "TPM sy IFRP",
+     "mofonaina_androany": "1Sam 16.14-23",
+     "mitovy": false,
+     "perikopa_source": [
+      "Jos 1.1-9",
+      "Jao 14.12-14",
+      "Asa 13.1-5"
+     ]
+    },
+    {
+     "date": "2027-07-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jos 1.1-9"
+     ],
+     "alahady": false,
+     "ref": "Jos 1.1-9",
+     "boky": "Jos",
+     "toko": 1,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-07-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "3Jao 5-8"
+     ],
+     "alahady": false,
+     "ref": "3Jao 5-8",
+     "boky": "3Jao",
+     "toko": 1,
+     "andininy_voalohany": 5,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-07-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 14.12-14"
+     ],
+     "alahady": false,
+     "ref": "Jao 14.12-14",
+     "boky": "Jao",
+     "toko": 14,
+     "andininy_voalohany": 12,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-07-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 35.3-4"
+     ],
+     "alahady": false,
+     "ref": "Isa 35.3-4",
+     "boky": "Isa",
+     "toko": 35,
+     "andininy_voalohany": 3,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-07-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Nom 11.16-23"
+     ],
+     "alahady": false,
+     "ref": "Nom 11.16-23",
+     "boky": "Nom",
+     "toko": 11,
+     "andininy_voalohany": 16,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-07-31",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 13.1-5"
+     ],
+     "alahady": false,
+     "ref": "Asa 13.1-5",
+     "boky": "Asa",
+     "toko": 13,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    }
+   ]
+  },
+  {
+   "month_name": "Aogositra",
+   "theme": "Kristiana mijoro amin'ny finoana",
+   "isa": 8,
+   "tsianjery": {
+    "teny": "Ny finoana izay anananao dia hazòny ho anao eo anatrehan'Andriamanitra.",
+    "ref": "Rom 14.22a"
+   },
+   "days": [
+    {
+     "date": "2027-08-01",
+     "name": "Alahady X manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Deo 31.1-8",
+      "Mat 14.24-36",
+      "Asa 4.13-22"
+     ],
+     "alahady": true,
+     "ref": "Mat 14.24-36",
+     "boky": "Mat",
+     "toko": 14,
+     "andininy_voalohany": 24,
+     "andininy_farany": 36,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 14.24-36",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 31.1-8",
+      "Mat 14.24-36",
+      "Asa 4.13-22"
+     ]
+    },
+    {
+     "date": "2027-08-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 2.18-29"
+     ],
+     "alahady": false,
+     "ref": "Apo 2.18-29",
+     "boky": "Apo",
+     "toko": 2,
+     "andininy_voalohany": 18,
+     "andininy_farany": 29
+    },
+    {
+     "date": "2027-08-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 31.1-8"
+     ],
+     "alahady": false,
+     "ref": "Deo 31.1-8",
+     "boky": "Deo",
+     "toko": 31,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-08-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Efe 6.10-20"
+     ],
+     "alahady": false,
+     "ref": "Efe 6.10-20",
+     "boky": "Efe",
+     "toko": 6,
+     "andininy_voalohany": 10,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-08-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jos 6.1-20"
+     ],
+     "alahady": false,
+     "ref": "Jos 6.1-20",
+     "boky": "Jos",
+     "toko": 6,
+     "andininy_voalohany": 1,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-08-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 4.13-22"
+     ],
+     "alahady": false,
+     "ref": "Asa 4.13-22",
+     "boky": "Asa",
+     "toko": 4,
+     "andininy_voalohany": 13,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-08-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 40.27-31"
+     ],
+     "alahady": false,
+     "ref": "Isa 40.27-31",
+     "boky": "Isa",
+     "toko": 40,
+     "andininy_voalohany": 27,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-08-08",
+     "name": "Alahady XI manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Sal 40.1-10",
+      "Lio 12.4-7",
+      "Asa 5.26-32"
+     ],
+     "alahady": true,
+     "ref": "Asa 5.26-32",
+     "boky": "Asa",
+     "toko": 5,
+     "andininy_voalohany": 26,
+     "andininy_farany": 32,
+     "fanamarihana": "KFTM - Maritiora",
+     "mofonaina_androany": "Asa 5.26-32",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 40.1-10",
+      "Lio 12.4-7",
+      "Asa 5.26-32"
+     ]
+    },
+    {
+     "date": "2027-08-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Dan 6.11-29"
+     ],
+     "alahady": false,
+     "ref": "Dan 6.11-29",
+     "boky": "Dan",
+     "toko": 6,
+     "andininy_voalohany": 11,
+     "andininy_farany": 29
+    },
+    {
+     "date": "2027-08-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gen 15.1-6"
+     ],
+     "alahady": false,
+     "ref": "Gen 15.1-6",
+     "boky": "Gen",
+     "toko": 15,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-08-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 40.1-10"
+     ],
+     "alahady": false,
+     "ref": "Sal 40.1-10",
+     "boky": "Sal",
+     "toko": 40,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-08-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jon 3.1-10"
+     ],
+     "alahady": false,
+     "ref": "Jon 3.1-10",
+     "boky": "Jon",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-08-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 12.4-7"
+     ],
+     "alahady": false,
+     "ref": "Lio 12.4-7",
+     "boky": "Lio",
+     "toko": 12,
+     "andininy_voalohany": 4,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-08-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Nom 13.25-33"
+     ],
+     "alahady": false,
+     "ref": "Nom 13.25-33",
+     "boky": "Nom",
+     "toko": 13,
+     "andininy_voalohany": 25,
+     "andininy_farany": 33
+    },
+    {
+     "date": "2027-08-15",
+     "name": "Alahady XII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Isa 41.8-13",
+      "Mar 5.35-43",
+      "Kol 2.4-7"
+     ],
+     "alahady": true,
+     "ref": "Isa 41.8-13",
+     "boky": "Isa",
+     "toko": 41,
+     "andininy_voalohany": 8,
+     "andininy_farany": 13,
+     "fanamarihana": null,
+     "mofonaina_androany": "Isa 41.8-13",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 41.8-13",
+      "Mar 5.35-43",
+      "Kol 2.4-7"
+     ]
+    },
+    {
+     "date": "2027-08-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 5.35-43"
+     ],
+     "alahady": false,
+     "ref": "Mar 5.35-43",
+     "boky": "Mar",
+     "toko": 5,
+     "andininy_voalohany": 35,
+     "andininy_farany": 43
+    },
+    {
+     "date": "2027-08-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Kol 2.4-7"
+     ],
+     "alahady": false,
+     "ref": "Kol 2.4-7",
+     "boky": "Kol",
+     "toko": 2,
+     "andininy_voalohany": 4,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-08-18",
+     "name": "Tsingerintaona FJKM",
+     "season": "",
+     "readings": [
+      "Isa 21.11-12",
+      "Jao 6.22-27",
+      "1Tim 3.14-16"
+     ],
+     "alahady": false,
+     "ref": "Jao 6.22-27",
+     "boky": "Jao",
+     "toko": 6,
+     "andininy_voalohany": 22,
+     "andininy_farany": 27,
+     "fanamarihana": null,
+     "mofonaina_androany": "Jao 6.22-27",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 21.11-12",
+      "Jao 6.22-27",
+      "1Tim 3.14-16"
+     ]
+    },
+    {
+     "date": "2027-08-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 21.11-12"
+     ],
+     "alahady": false,
+     "ref": "Isa 21.11-12",
+     "boky": "Isa",
+     "toko": 21,
+     "andininy_voalohany": 11,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-08-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 3.14-16"
+     ],
+     "alahady": false,
+     "ref": "1Tim 3.14-16",
+     "boky": "1Tim",
+     "toko": 3,
+     "andininy_voalohany": 14,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-08-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 14.13-23"
+     ],
+     "alahady": false,
+     "ref": "Rom 14.13-23",
+     "boky": "Rom",
+     "toko": 14,
+     "andininy_voalohany": 13,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-08-22",
+     "name": "Alahady XIII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Oha 16.1-9",
+      "Mat 10.16-20",
+      "Rom 12.9-13"
+     ],
+     "alahady": true,
+     "ref": "Mat 10.16-20",
+     "boky": "Mat",
+     "toko": 10,
+     "andininy_voalohany": 16,
+     "andininy_farany": 20,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 10.16-20",
+     "mitovy": true,
+     "perikopa_source": [
+      "Oha 16.1-9",
+      "Mat 10.16-20",
+      "Rom 12.9-13"
+     ]
+    },
+    {
+     "date": "2027-08-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Est 7.1-10"
+     ],
+     "alahady": false,
+     "ref": "Est 7.1-10",
+     "boky": "Est",
+     "toko": 7,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-08-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 16.1-9"
+     ],
+     "alahady": false,
+     "ref": "Oha 16.1-9",
+     "boky": "Oha",
+     "toko": 16,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-08-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Fil 1.27-30"
+     ],
+     "alahady": false,
+     "ref": "Fil 1.27-30",
+     "boky": "Fil",
+     "toko": 1,
+     "andininy_voalohany": 27,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-08-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 12.9-13"
+     ],
+     "alahady": false,
+     "ref": "Rom 12.9-13",
+     "boky": "Rom",
+     "toko": 12,
+     "andininy_voalohany": 9,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-08-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Dan 3.16-18"
+     ],
+     "alahady": false,
+     "ref": "Dan 3.16-18",
+     "boky": "Dan",
+     "toko": 3,
+     "andininy_voalohany": 16,
+     "andininy_farany": 18
+    },
+    {
+     "date": "2027-08-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 8.22-25"
+     ],
+     "alahady": false,
+     "ref": "Lio 8.22-25",
+     "boky": "Lio",
+     "toko": 8,
+     "andininy_voalohany": 22,
+     "andininy_farany": 25
+    },
+    {
+     "date": "2027-08-29",
+     "name": "Alahady XIV manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Job 31.13-23",
+      "Jao 16.29-33",
+      "2Kor 4.7-11"
+     ],
+     "alahady": true,
+     "ref": "2Kor 4.7-11",
+     "boky": "2Kor",
+     "toko": 4,
+     "andininy_voalohany": 7,
+     "andininy_farany": 11,
+     "fanamarihana": "Orphelinat FJKM - AKAFITA",
+     "mofonaina_androany": "2Kor 4.7-11",
+     "mitovy": true,
+     "perikopa_source": [
+      "Job 31.13-23",
+      "Jao 16.29-33",
+      "2Kor 4.7-11"
+     ]
+    },
+    {
+     "date": "2027-08-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Job 31.13-23"
+     ],
+     "alahady": false,
+     "ref": "Job 31.13-23",
+     "boky": "Job",
+     "toko": 31,
+     "andininy_voalohany": 13,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-08-31",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 16.29-33"
+     ],
+     "alahady": false,
+     "ref": "Jao 16.29-33",
+     "boky": "Jao",
+     "toko": 16,
+     "andininy_voalohany": 29,
+     "andininy_farany": 33
+    }
+   ]
+  },
+  {
+   "month_name": "Septambra",
+   "theme": "Kristiana manohitra ny fampianaran-diso",
+   "isa": 9,
+   "tsianjery": {
+    "teny": "Aza mety havilin'izay fampianarana maro hafahafa ianareo.",
+    "ref": "Heb 13.9a"
+   },
+   "days": [
+    {
+     "date": "2027-09-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jod 8-11"
+     ],
+     "alahady": false,
+     "ref": "Jod 8-11",
+     "boky": "Jod",
+     "toko": 1,
+     "andininy_voalohany": 8,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-09-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 12.8-27"
+     ],
+     "alahady": false,
+     "ref": "Mar 12.8-27",
+     "boky": "Mar",
+     "toko": 12,
+     "andininy_voalohany": 8,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-09-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 4.1-10"
+     ],
+     "alahady": false,
+     "ref": "1Tim 4.1-10",
+     "boky": "1Tim",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-09-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 2.12-17"
+     ],
+     "alahady": false,
+     "ref": "Apo 2.12-17",
+     "boky": "Apo",
+     "toko": 2,
+     "andininy_voalohany": 12,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-09-05",
+     "name": "Alahady XV manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Sal 119.9-16",
+      "Mat 7.15-20",
+      "2Pet 2.1-3"
+     ],
+     "alahady": true,
+     "ref": "Mat 7.15-20",
+     "boky": "Mat",
+     "toko": 7,
+     "andininy_voalohany": 15,
+     "andininy_farany": 20,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 7.15-20",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 119.9-16",
+      "Mat 7.15-20",
+      "2Pet 2.1-3"
+     ]
+    },
+    {
+     "date": "2027-09-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 10.1-12"
+     ],
+     "alahady": false,
+     "ref": "Mar 10.1-12",
+     "boky": "Mar",
+     "toko": 10,
+     "andininy_voalohany": 1,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-09-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 13.13-20"
+     ],
+     "alahady": false,
+     "ref": "Oha 13.13-20",
+     "boky": "Oha",
+     "toko": 13,
+     "andininy_voalohany": 13,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-09-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Pet 2.1-3"
+     ],
+     "alahady": false,
+     "ref": "2Pet 2.1-3",
+     "boky": "2Pet",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 3
+    },
+    {
+     "date": "2027-09-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 13.7-16"
+     ],
+     "alahady": false,
+     "ref": "Heb 13.7-16",
+     "boky": "Heb",
+     "toko": 13,
+     "andininy_voalohany": 7,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-09-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 119.9-16"
+     ],
+     "alahady": false,
+     "ref": "Sal 119.9-16",
+     "boky": "Sal",
+     "toko": 119,
+     "andininy_voalohany": 9,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-09-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Kol 2.6-15"
+     ],
+     "alahady": false,
+     "ref": "Kol 2.6-15",
+     "boky": "Kol",
+     "toko": 2,
+     "andininy_voalohany": 6,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-09-12",
+     "name": "Alahady XVI manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Eze 18.23-32",
+      "Mar 16.12-18",
+      "2Tim 4.1-5"
+     ],
+     "alahady": true,
+     "ref": "2Tim 4.1-5",
+     "boky": "2Tim",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5,
+     "fanamarihana": "Sampanasa A.F.F",
+     "mofonaina_androany": "2Tim 4.1-5",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eze 18.23-32",
+      "Mar 16.12-18",
+      "2Tim 4.1-5"
+     ]
+    },
+    {
+     "date": "2027-09-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 23.16-22"
+     ],
+     "alahady": false,
+     "ref": "Jer 23.16-22",
+     "boky": "Jer",
+     "toko": 23,
+     "andininy_voalohany": 16,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-09-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 16.12-18"
+     ],
+     "alahady": false,
+     "ref": "Mar 16.12-18",
+     "boky": "Mar",
+     "toko": 16,
+     "andininy_voalohany": 12,
+     "andininy_farany": 18
+    },
+    {
+     "date": "2027-09-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 21.1-4"
+     ],
+     "alahady": false,
+     "ref": "Lio 21.1-4",
+     "boky": "Lio",
+     "toko": 21,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-09-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gal 1.6-12"
+     ],
+     "alahady": false,
+     "ref": "Gal 1.6-12",
+     "boky": "Gal",
+     "toko": 1,
+     "andininy_voalohany": 6,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-09-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eze 18.23-32"
+     ],
+     "alahady": false,
+     "ref": "Eze 18.23-32",
+     "boky": "Eze",
+     "toko": 18,
+     "andininy_voalohany": 23,
+     "andininy_farany": 32
+    },
+    {
+     "date": "2027-09-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 15.1-14"
+     ],
+     "alahady": false,
+     "ref": "Mat 15.1-14",
+     "boky": "Mat",
+     "toko": 15,
+     "andininy_voalohany": 1,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-09-19",
+     "name": "Alahady XVII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Jer 28.10-17",
+      "Mar 7.1-13",
+      "2Jao 1.7-11"
+     ],
+     "alahady": true,
+     "ref": "Mar 7.1-13",
+     "boky": "Mar",
+     "toko": 7,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mar 7.1-13",
+     "mitovy": true,
+     "perikopa_source": [
+      "Jer 28.10-17",
+      "Mar 7.1-13",
+      "2Jao 1.7-11"
+     ]
+    },
+    {
+     "date": "2027-09-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 9.1-7"
+     ],
+     "alahady": false,
+     "ref": "Jao 9.1-7",
+     "boky": "Jao",
+     "toko": 9,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-09-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 12.1-8"
+     ],
+     "alahady": false,
+     "ref": "Mat 12.1-8",
+     "boky": "Mat",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-09-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 28.10-17"
+     ],
+     "alahady": false,
+     "ref": "Jer 28.10-17",
+     "boky": "Jer",
+     "toko": 28,
+     "andininy_voalohany": 10,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-09-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 4.1-13"
+     ],
+     "alahady": false,
+     "ref": "Lio 4.1-13",
+     "boky": "Lio",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-09-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Jao 1.7-11"
+     ],
+     "alahady": false,
+     "ref": "2Jao 1.7-11",
+     "boky": "2Jao",
+     "toko": 1,
+     "andininy_voalohany": 7,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-09-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 8.16-23"
+     ],
+     "alahady": false,
+     "ref": "Isa 8.16-23",
+     "boky": "Isa",
+     "toko": 8,
+     "andininy_voalohany": 16,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-09-26",
+     "name": "Alahady XVIII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Deo 13.2-6",
+      "Mat 16.5-12",
+      "2Tes 2.15-17"
+     ],
+     "alahady": true,
+     "ref": "Deo 13.2-6",
+     "boky": "Deo",
+     "toko": 13,
+     "andininy_voalohany": 2,
+     "andininy_farany": 6,
+     "fanamarihana": "Sampanasa FFP",
+     "mofonaina_androany": "Deo 13.2-6",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 13.2-6",
+      "Mat 16.5-12",
+      "2Tes 2.15-17"
+     ]
+    },
+    {
+     "date": "2027-09-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 16.17-20"
+     ],
+     "alahady": false,
+     "ref": "Rom 16.17-20",
+     "boky": "Rom",
+     "toko": 16,
+     "andininy_voalohany": 17,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-09-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 16.5-12"
+     ],
+     "alahady": false,
+     "ref": "Mat 16.5-12",
+     "boky": "Mat",
+     "toko": 16,
+     "andininy_voalohany": 5,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-09-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Mpan 18.16-23"
+     ],
+     "alahady": false,
+     "ref": "1Mpan 18.16-23",
+     "boky": "1Mpan",
+     "toko": 18,
+     "andininy_voalohany": 16,
+     "andininy_farany": 23
+    },
+    {
+     "date": "2027-09-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tes 2.15-17"
+     ],
+     "alahady": false,
+     "ref": "2Tes 2.15-17",
+     "boky": "2Tes",
+     "toko": 2,
+     "andininy_voalohany": 15,
+     "andininy_farany": 17
+    }
+   ]
+  },
+  {
+   "month_name": "Oktobra",
+   "theme": "Kristiana tsy mizaha tavan'olona",
+   "isa": 10,
+   "tsianjery": {
+    "teny": "...Tiava ny fahavalonareo, ary mivavaha ho an'izay manenjika anareo",
+    "ref": "Mat 5.44"
+   },
+   "days": [
+    {
+     "date": "2027-10-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jak 2.1-13"
+     ],
+     "alahady": false,
+     "ref": "Jak 2.1-13",
+     "boky": "Jak",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-10-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 10.25-37"
+     ],
+     "alahady": false,
+     "ref": "Lio 10.25-37",
+     "boky": "Lio",
+     "toko": 10,
+     "andininy_voalohany": 25,
+     "andininy_farany": 37
+    },
+    {
+     "date": "2027-10-03",
+     "name": "Alahady XIX manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Sal 133.1-3",
+      "Mat 5.43-48",
+      "Jak 2.1-13"
+     ],
+     "alahady": true,
+     "ref": "Sal 133.1-3",
+     "boky": "Sal",
+     "toko": 133,
+     "andininy_voalohany": 1,
+     "andininy_farany": 3,
+     "fanamarihana": null,
+     "mofonaina_androany": "Sal 133.1-3",
+     "mitovy": true,
+     "pirinty": "Alah.XVIX",
+     "perikopa_source": [
+      "Sal 133.1-3",
+      "Mat 5.43-48",
+      "Jak 2.1-13"
+     ]
+    },
+    {
+     "date": "2027-10-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Asa 10.34-43"
+     ],
+     "alahady": false,
+     "ref": "Asa 10.34-43",
+     "boky": "Asa",
+     "toko": 10,
+     "andininy_voalohany": 34,
+     "andininy_farany": 43
+    },
+    {
+     "date": "2027-10-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lev 25.39-46"
+     ],
+     "alahady": false,
+     "ref": "Lev 25.39-46",
+     "boky": "Lev",
+     "toko": 25,
+     "andininy_voalohany": 39,
+     "andininy_farany": 46
+    },
+    {
+     "date": "2027-10-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 2.1-11"
+     ],
+     "alahady": false,
+     "ref": "Rom 2.1-11",
+     "boky": "Rom",
+     "toko": 2,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-10-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 5.43-48"
+     ],
+     "alahady": false,
+     "ref": "Mat 5.43-48",
+     "boky": "Mat",
+     "toko": 5,
+     "andininy_voalohany": 43,
+     "andininy_farany": 48
+    },
+    {
+     "date": "2027-10-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lev 19.15-18"
+     ],
+     "alahady": false,
+     "ref": "Lev 19.15-18",
+     "boky": "Lev",
+     "toko": 19,
+     "andininy_voalohany": 15,
+     "andininy_farany": 18
+    },
+    {
+     "date": "2027-10-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 10.17-19"
+     ],
+     "alahady": false,
+     "ref": "Deo 10.17-19",
+     "boky": "Deo",
+     "toko": 10,
+     "andininy_voalohany": 17,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-10-10",
+     "name": "Alahady XX manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "2Tan 19.4-7",
+      "Jao 4.1-10",
+      "1Kor 12.1-13"
+     ],
+     "alahady": true,
+     "ref": "Jao 4.1-10",
+     "boky": "Jao",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10,
+     "fanamarihana": "Radio Protestanta",
+     "mofonaina_androany": "Jao 4.1-10",
+     "mitovy": true,
+     "perikopa_source": [
+      "2Tan 19.4-7",
+      "Jao 4.1-10",
+      "1Kor 12.1-13"
+     ]
+    },
+    {
+     "date": "2027-10-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 28.16-21"
+     ],
+     "alahady": false,
+     "ref": "Oha 28.16-21",
+     "boky": "Oha",
+     "toko": 28,
+     "andininy_voalohany": 16,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-10-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 14.12-14"
+     ],
+     "alahady": false,
+     "ref": "Lio 14.12-14",
+     "boky": "Lio",
+     "toko": 14,
+     "andininy_voalohany": 12,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-10-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tan 19.4-7"
+     ],
+     "alahady": false,
+     "ref": "2Tan 19.4-7",
+     "boky": "2Tan",
+     "toko": 19,
+     "andininy_voalohany": 4,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-10-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Sam 16.4-13"
+     ],
+     "alahady": false,
+     "ref": "1Sam 16.4-13",
+     "boky": "1Sam",
+     "toko": 16,
+     "andininy_voalohany": 4,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-10-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 12.1-13"
+     ],
+     "alahady": false,
+     "ref": "1Kor 12.1-13",
+     "boky": "1Kor",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-10-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 9.9-13"
+     ],
+     "alahady": false,
+     "ref": "Mat 9.9-13",
+     "boky": "Mat",
+     "toko": 9,
+     "andininy_voalohany": 9,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-10-17",
+     "name": "Alahady XXI manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Nom 6.1-8",
+      "Mat 12.46-50",
+      "Rom 12.1-8"
+     ],
+     "alahady": true,
+     "ref": "Rom 12.1-8",
+     "boky": "Rom",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8,
+     "fanamarihana": "Masera MAMRE",
+     "mofonaina_androany": "Rom 12.1-8",
+     "mitovy": true,
+     "perikopa_source": [
+      "Nom 6.1-8",
+      "Mat 12.46-50",
+      "Rom 12.1-8"
+     ]
+    },
+    {
+     "date": "2027-10-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Zak 7.8-14"
+     ],
+     "alahady": false,
+     "ref": "Zak 7.8-14",
+     "boky": "Zak",
+     "toko": 7,
+     "andininy_voalohany": 8,
+     "andininy_farany": 14
+    },
+    {
+     "date": "2027-10-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 12.46-50"
+     ],
+     "alahady": false,
+     "ref": "Mat 12.46-50",
+     "boky": "Mat",
+     "toko": 12,
+     "andininy_voalohany": 46,
+     "andininy_farany": 50
+    },
+    {
+     "date": "2027-10-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Jao 4.12-21"
+     ],
+     "alahady": false,
+     "ref": "1Jao 4.12-21",
+     "boky": "1Jao",
+     "toko": 4,
+     "andininy_voalohany": 12,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-10-21",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Nom 6.1-8"
+     ],
+     "alahady": false,
+     "ref": "Nom 6.1-8",
+     "boky": "Nom",
+     "toko": 6,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-10-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 8.3-11"
+     ],
+     "alahady": false,
+     "ref": "Jao 8.3-11",
+     "boky": "Jao",
+     "toko": 8,
+     "andininy_voalohany": 3,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-10-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 10.11-15"
+     ],
+     "alahady": false,
+     "ref": "Rom 10.11-15",
+     "boky": "Rom",
+     "toko": 10,
+     "andininy_voalohany": 11,
+     "andininy_farany": 15
+    },
+    {
+     "date": "2027-10-24",
+     "name": "Alahady XXII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Deo 1.9-18",
+      "Lio 16.19-31",
+      "1Kor 3.1-9"
+     ],
+     "alahady": true,
+     "ref": "Deo 1.9-18",
+     "boky": "Deo",
+     "toko": 1,
+     "andininy_voalohany": 9,
+     "andininy_farany": 18,
+     "fanamarihana": "SAFIF FJKM",
+     "mofonaina_androany": "Deo 1.9-18",
+     "mitovy": true,
+     "perikopa_source": [
+      "Deo 1.9-18",
+      "Lio 16.19-31",
+      "1Kor 3.1-9"
+     ]
+    },
+    {
+     "date": "2027-10-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 10.13-16"
+     ],
+     "alahady": false,
+     "ref": "Mar 10.13-16",
+     "boky": "Mar",
+     "toko": 10,
+     "andininy_voalohany": 13,
+     "andininy_farany": 16
+    },
+    {
+     "date": "2027-10-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 16.19-31"
+     ],
+     "alahady": false,
+     "ref": "Lio 16.19-31",
+     "boky": "Lio",
+     "toko": 16,
+     "andininy_voalohany": 19,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-10-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 56.1-8"
+     ],
+     "alahady": false,
+     "ref": "Isa 56.1-8",
+     "boky": "Isa",
+     "toko": 56,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-10-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 3.1-9"
+     ],
+     "alahady": false,
+     "ref": "1Kor 3.1-9",
+     "boky": "1Kor",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-10-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 22.1-6"
+     ],
+     "alahady": false,
+     "ref": "Oha 22.1-6",
+     "boky": "Oha",
+     "toko": 22,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-10-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 23.1-12"
+     ],
+     "alahady": false,
+     "ref": "Mat 23.1-12",
+     "boky": "Mat",
+     "toko": 23,
+     "andininy_voalohany": 1,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-10-31",
+     "name": "Alahady XXIII manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Lev 25.39-46",
+      "Mat 23.1-12",
+      "Gal 3.23-29"
+     ],
+     "alahady": true,
+     "ref": "Gal 3.23-29",
+     "boky": "Gal",
+     "toko": 3,
+     "andininy_voalohany": 23,
+     "andininy_farany": 29,
+     "fanamarihana": "Reformasiona",
+     "mofonaina_androany": "Gal 3.23-29",
+     "mitovy": true,
+     "perikopa_source": [
+      "Lev 25.39-46",
+      "Mat 23.1-12",
+      "Gal 3.23-29"
+     ]
+    }
+   ]
+  },
+  {
+   "month_name": "Novambra",
+   "theme": "Kristiana miomana handray ny Tompo",
+   "isa": 11,
+   "tsianjery": {
+    "teny": "Fa ny fanjakantsika dia any an-danitra, ary avy any koa no iandrasantsika Mpamonjy, dia Jesoa Kristy Tompo",
+    "ref": "Fil 3.20"
+   },
+   "days": [
+    {
+     "date": "2027-11-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Pet 3.8-13"
+     ],
+     "alahady": false,
+     "ref": "2Pet 3.8-13",
+     "boky": "2Pet",
+     "toko": 3,
+     "andininy_voalohany": 8,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-11-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Oha 3.27-35"
+     ],
+     "alahady": false,
+     "ref": "Oha 3.27-35",
+     "boky": "Oha",
+     "toko": 3,
+     "andininy_voalohany": 27,
+     "andininy_farany": 35
+    },
+    {
+     "date": "2027-11-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Kor 15.50-53"
+     ],
+     "alahady": false,
+     "ref": "1Kor 15.50-53",
+     "boky": "1Kor",
+     "toko": 15,
+     "andininy_voalohany": 50,
+     "andininy_farany": 53
+    },
+    {
+     "date": "2027-11-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 25.31-46"
+     ],
+     "alahady": false,
+     "ref": "Mat 25.31-46",
+     "boky": "Mat",
+     "toko": 25,
+     "andininy_voalohany": 31,
+     "andininy_farany": 46
+    },
+    {
+     "date": "2027-11-05",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 12.1-3"
+     ],
+     "alahady": false,
+     "ref": "Jer 12.1-3",
+     "boky": "Jer",
+     "toko": 12,
+     "andininy_voalohany": 1,
+     "andininy_farany": 3
+    },
+    {
+     "date": "2027-11-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gen 6.17-22"
+     ],
+     "alahady": false,
+     "ref": "Gen 6.17-22",
+     "boky": "Gen",
+     "toko": 6,
+     "andininy_voalohany": 17,
+     "andininy_farany": 22
+    },
+    {
+     "date": "2027-11-07",
+     "name": "Alahady XXIV manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Isa 35.1-4",
+      "Mat 24.42-44",
+      "Rom 5.1-5"
+     ],
+     "alahady": true,
+     "ref": "Isa 35.1-4",
+     "boky": "Isa",
+     "toko": 35,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4,
+     "fanamarihana": null,
+     "mofonaina_androany": "Isa 35.1-4",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 35.1-4",
+      "Mat 24.42-44",
+      "Rom 5.1-5"
+     ]
+    },
+    {
+     "date": "2027-11-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 10.28-30"
+     ],
+     "alahady": false,
+     "ref": "Mat 10.28-30",
+     "boky": "Mat",
+     "toko": 10,
+     "andininy_voalohany": 28,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-11-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 45.14-17"
+     ],
+     "alahady": false,
+     "ref": "Isa 45.14-17",
+     "boky": "Isa",
+     "toko": 45,
+     "andininy_voalohany": 14,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-11-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 24.42-44"
+     ],
+     "alahady": false,
+     "ref": "Mat 24.42-44",
+     "boky": "Mat",
+     "toko": 24,
+     "andininy_voalohany": 42,
+     "andininy_farany": 44
+    },
+    {
+     "date": "2027-11-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Joe 2.12-17"
+     ],
+     "alahady": false,
+     "ref": "Joe 2.12-17",
+     "boky": "Joe",
+     "toko": 2,
+     "andininy_voalohany": 12,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-11-12",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 5.1-5"
+     ],
+     "alahady": false,
+     "ref": "Rom 5.1-5",
+     "boky": "Rom",
+     "toko": 5,
+     "andininy_voalohany": 1,
+     "andininy_farany": 5
+    },
+    {
+     "date": "2027-11-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 25.1-13"
+     ],
+     "alahady": false,
+     "ref": "Mat 25.1-13",
+     "boky": "Mat",
+     "toko": 25,
+     "andininy_voalohany": 1,
+     "andininy_farany": 13
+    },
+    {
+     "date": "2027-11-14",
+     "name": "Alahady XXV manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Eze 34.1-10",
+      "Lio 19.1-10",
+      "Fil 3.17-21"
+     ],
+     "alahady": true,
+     "ref": "Lio 19.1-10",
+     "boky": "Lio",
+     "toko": 19,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10,
+     "fanamarihana": "Fitantanana ny Fananana FJKM (FIFA)",
+     "mofonaina_androany": "Lio 19.1-10",
+     "mitovy": true,
+     "perikopa_source": [
+      "Eze 34.1-10",
+      "Lio 19.1-10",
+      "Fil 3.17-21"
+     ]
+    },
+    {
+     "date": "2027-11-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jak 5.9-12"
+     ],
+     "alahady": false,
+     "ref": "Jak 5.9-12",
+     "boky": "Jak",
+     "toko": 5,
+     "andininy_voalohany": 9,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-11-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 12.25-29"
+     ],
+     "alahady": false,
+     "ref": "Heb 12.25-29",
+     "boky": "Heb",
+     "toko": 12,
+     "andininy_voalohany": 25,
+     "andininy_farany": 29
+    },
+    {
+     "date": "2027-11-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Eze 34.1-10"
+     ],
+     "alahady": false,
+     "ref": "Eze 34.1-10",
+     "boky": "Eze",
+     "toko": 34,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-11-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Job 22.12-20"
+     ],
+     "alahady": false,
+     "ref": "Job 22.12-20",
+     "boky": "Job",
+     "toko": 22,
+     "andininy_voalohany": 12,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-11-19",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Fil 3.17-21"
+     ],
+     "alahady": false,
+     "ref": "Fil 3.17-21",
+     "boky": "Fil",
+     "toko": 3,
+     "andininy_voalohany": 17,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-11-20",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Lio 17.20-37"
+     ],
+     "alahady": false,
+     "ref": "Lio 17.20-37",
+     "boky": "Lio",
+     "toko": 17,
+     "andininy_voalohany": 20,
+     "andininy_farany": 37
+    },
+    {
+     "date": "2027-11-21",
+     "name": "Alahady XXVI manaraka ny Trinite",
+     "season": "",
+     "readings": [
+      "Isa 52.1-8",
+      "Jao 10.1-10",
+      "1Kor 9.15-18"
+     ],
+     "alahady": true,
+     "ref": "1Kor 9.15-18",
+     "boky": "1Kor",
+     "toko": 9,
+     "andininy_voalohany": 15,
+     "andininy_farany": 18,
+     "fanamarihana": "SAMPATI",
+     "mofonaina_androany": "1Kor 9.15-18",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 52.1-8",
+      "Jao 10.1-10",
+      "1Kor 9.15-18"
+     ]
+    },
+    {
+     "date": "2027-11-22",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 24.45-51"
+     ],
+     "alahady": false,
+     "ref": "Mat 24.45-51",
+     "boky": "Mat",
+     "toko": 24,
+     "andininy_voalohany": 45,
+     "andininy_farany": 51
+    },
+    {
+     "date": "2027-11-23",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Deo 32.28-31"
+     ],
+     "alahady": false,
+     "ref": "Deo 32.28-31",
+     "boky": "Deo",
+     "toko": 32,
+     "andininy_voalohany": 28,
+     "andininy_farany": 31
+    },
+    {
+     "date": "2027-11-24",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jao 10.1-10"
+     ],
+     "alahady": false,
+     "ref": "Jao 10.1-10",
+     "boky": "Jao",
+     "toko": 10,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-11-25",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 25.14-30"
+     ],
+     "alahady": false,
+     "ref": "Mat 25.14-30",
+     "boky": "Mat",
+     "toko": 25,
+     "andininy_voalohany": 14,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-11-26",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 52.1-8"
+     ],
+     "alahady": false,
+     "ref": "Isa 52.1-8",
+     "boky": "Isa",
+     "toko": 52,
+     "andininy_voalohany": 1,
+     "andininy_farany": 8
+    },
+    {
+     "date": "2027-11-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tes 5.4-11"
+     ],
+     "alahady": false,
+     "ref": "1Tes 5.4-11",
+     "boky": "1Tes",
+     "toko": 5,
+     "andininy_voalohany": 4,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-11-28",
+     "name": "Advento I",
+     "season": "",
+     "readings": [
+      "Isa 50.4-9",
+      "Mar 7.24-30",
+      "Heb 12.14-17"
+     ],
+     "alahady": true,
+     "ref": "Isa 50.4-9",
+     "boky": "Isa",
+     "toko": 50,
+     "andininy_voalohany": 4,
+     "andininy_farany": 9,
+     "fanamarihana": "KPMS",
+     "mofonaina_androany": "Isa 50.4-9",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 50.4-9",
+      "Mar 7.24-30",
+      "Heb 12.14-17"
+     ]
+    },
+    {
+     "date": "2027-11-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mar 7.24-30"
+     ],
+     "alahady": false,
+     "ref": "Mar 7.24-30",
+     "boky": "Mar",
+     "toko": 7,
+     "andininy_voalohany": 24,
+     "andininy_farany": 30
+    },
+    {
+     "date": "2027-11-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Heb 12.14-17"
+     ],
+     "alahady": false,
+     "ref": "Heb 12.14-17",
+     "boky": "Heb",
+     "toko": 12,
+     "andininy_voalohany": 14,
+     "andininy_farany": 17
+    }
+   ]
+  },
+  {
+   "month_name": "Desambra",
+   "theme": "Kristiana manome voninahitra ny Mpamonjy",
+   "isa": 12,
+   "tsianjery": {
+    "teny": "Ho an'ilay mipetraka eo ambonin'ny seza fiandrianana sy ho an'ny Zanak'ondry anie ny saotra sy ny haja sy ny voninahitra ary ny fanjakana mandrakizay mandrakizay.",
+    "ref": "Apo 5.13b"
+   },
+   "days": [
+    {
+     "date": "2027-12-01",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 66.1-4"
+     ],
+     "alahady": false,
+     "ref": "Sal 66.1-4",
+     "boky": "Sal",
+     "toko": 66,
+     "andininy_voalohany": 1,
+     "andininy_farany": 4
+    },
+    {
+     "date": "2027-12-02",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jos 7.16-19"
+     ],
+     "alahady": false,
+     "ref": "Jos 7.16-19",
+     "boky": "Jos",
+     "toko": 7,
+     "andininy_voalohany": 16,
+     "andininy_farany": 19
+    },
+    {
+     "date": "2027-12-03",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Tim 1.6-12"
+     ],
+     "alahady": false,
+     "ref": "2Tim 1.6-12",
+     "boky": "2Tim",
+     "toko": 1,
+     "andininy_voalohany": 6,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-12-04",
+     "name": "",
+     "season": "",
+     "readings": [
+      "2Pet 1.16-21"
+     ],
+     "alahady": false,
+     "ref": "2Pet 1.16-21",
+     "boky": "2Pet",
+     "toko": 1,
+     "andininy_voalohany": 16,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-12-05",
+     "name": "Advento II",
+     "season": "",
+     "readings": [
+      "1Tan 16.23-27",
+      "Lio 19.37-38",
+      "Apo 5.13-14"
+     ],
+     "alahady": true,
+     "ref": "Lio 19.37-38",
+     "boky": "Lio",
+     "toko": 19,
+     "andininy_voalohany": 37,
+     "andininy_farany": 38,
+     "fanamarihana": null,
+     "mofonaina_androany": "Lio 19.37-38",
+     "mitovy": true,
+     "perikopa_source": [
+      "1Tan 16.23-27",
+      "Lio 19.37-38",
+      "Apo 5.13-14"
+     ]
+    },
+    {
+     "date": "2027-12-06",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 96.1-10"
+     ],
+     "alahady": false,
+     "ref": "Sal 96.1-10",
+     "boky": "Sal",
+     "toko": 96,
+     "andininy_voalohany": 1,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-12-07",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tan 16.23-27"
+     ],
+     "alahady": false,
+     "ref": "1Tan 16.23-27",
+     "boky": "1Tan",
+     "toko": 16,
+     "andininy_voalohany": 23,
+     "andininy_farany": 27
+    },
+    {
+     "date": "2027-12-08",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 40.1-11"
+     ],
+     "alahady": false,
+     "ref": "Isa 40.1-11",
+     "boky": "Isa",
+     "toko": 40,
+     "andininy_voalohany": 1,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-12-09",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jer 13.15-17"
+     ],
+     "alahady": false,
+     "ref": "Jer 13.15-17",
+     "boky": "Jer",
+     "toko": 13,
+     "andininy_voalohany": 15,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-12-10",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Jod 24-25"
+     ],
+     "alahady": false,
+     "ref": "Jod 24-25",
+     "boky": "Jod",
+     "toko": 1,
+     "andininy_voalohany": 24,
+     "andininy_farany": 25
+    },
+    {
+     "date": "2027-12-11",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 7.11-12"
+     ],
+     "alahady": false,
+     "ref": "Apo 7.11-12",
+     "boky": "Apo",
+     "toko": 7,
+     "andininy_voalohany": 11,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-12-12",
+     "name": "Advento III",
+     "season": "",
+     "readings": [
+      "Sal 119.105-112",
+      "Mat 21.15-17",
+      "1Jao 3.1-6"
+     ],
+     "alahady": true,
+     "ref": "Sal 119.105-112",
+     "boky": "Sal",
+     "toko": 119,
+     "andininy_voalohany": 105,
+     "andininy_farany": 112,
+     "fanamarihana": "Sampana Sekoly Alahady",
+     "mofonaina_androany": "Sal 119.105-112",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 119.105-112",
+      "Mat 21.15-17",
+      "1Jao 3.1-6"
+     ]
+    },
+    {
+     "date": "2027-12-13",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 8.1-9"
+     ],
+     "alahady": false,
+     "ref": "Sal 8.1-9",
+     "boky": "Sal",
+     "toko": 8,
+     "andininy_voalohany": 1,
+     "andininy_farany": 9
+    },
+    {
+     "date": "2027-12-14",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Mat 21.15-17"
+     ],
+     "alahady": false,
+     "ref": "Mat 21.15-17",
+     "boky": "Mat",
+     "toko": 21,
+     "andininy_voalohany": 15,
+     "andininy_farany": 17
+    },
+    {
+     "date": "2027-12-15",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Isa 9.5-6"
+     ],
+     "alahady": false,
+     "ref": "Isa 9.5-6",
+     "boky": "Isa",
+     "toko": 9,
+     "andininy_voalohany": 5,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-12-16",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Jao 3.1-6"
+     ],
+     "alahady": false,
+     "ref": "1Jao 3.1-6",
+     "boky": "1Jao",
+     "toko": 3,
+     "andininy_voalohany": 1,
+     "andininy_farany": 6
+    },
+    {
+     "date": "2027-12-17",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Rom 15.7-12"
+     ],
+     "alahady": false,
+     "ref": "Rom 15.7-12",
+     "boky": "Rom",
+     "toko": 15,
+     "andininy_voalohany": 7,
+     "andininy_farany": 12
+    },
+    {
+     "date": "2027-12-18",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Gal 4.1-7"
+     ],
+     "alahady": false,
+     "ref": "Gal 4.1-7",
+     "boky": "Gal",
+     "toko": 4,
+     "andininy_voalohany": 1,
+     "andininy_farany": 7
+    },
+    {
+     "date": "2027-12-19",
+     "name": "Advento IV",
+     "season": "",
+     "readings": [
+      "Sal 66.1-4",
+      "Jao 9.24-38",
+      "Jod 24-25"
+     ],
+     "alahady": true,
+     "ref": "Jao 9.24-38",
+     "boky": "Jao",
+     "toko": 9,
+     "andininy_voalohany": 24,
+     "andininy_farany": 38,
+     "fanamarihana": null,
+     "mofonaina_androany": "Jao 9.24-38",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 66.1-4",
+      "Jao 9.24-38",
+      "Jod 24-25"
+     ]
+    },
+    {
+     "date": "2027-12-20",
+     "name": "Alatsinainy Sambatra",
+     "season": "",
+     "readings": [
+      "Jos 7.16-19",
+      "Lio 1.26-29",
+      "2Pet 1.16-21"
+     ],
+     "alahady": false,
+     "ref": "Lio 1.26-29",
+     "boky": "Lio",
+     "toko": 1,
+     "andininy_voalohany": 26,
+     "andininy_farany": 29,
+     "fanamarihana": null,
+     "mofonaina_androany": "Lio 1.26-29",
+     "mitovy": true,
+     "perikopa_source": [
+      "Jos 7.16-19",
+      "Lio 1.26-29",
+      "2Pet 1.16-21"
+     ]
+    },
+    {
+     "date": "2027-12-21",
+     "name": "Talata Sambatra",
+     "season": "",
+     "readings": [
+      "Sal 8.1-9",
+      "Lio 1.30-38",
+      "Efe 3.20-21"
+     ],
+     "alahady": false,
+     "ref": "Lio 1.30-38",
+     "boky": "Lio",
+     "toko": 1,
+     "andininy_voalohany": 30,
+     "andininy_farany": 38,
+     "fanamarihana": null,
+     "mofonaina_androany": "Lio 1.30-38",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 8.1-9",
+      "Lio 1.30-38",
+      "Efe 3.20-21"
+     ]
+    },
+    {
+     "date": "2027-12-22",
+     "name": "Alarobia Sambatra",
+     "season": "",
+     "readings": [
+      "Sal 96.1-10",
+      "Lio 1.39-50",
+      "1Tim 1.17-20"
+     ],
+     "alahady": false,
+     "ref": "Lio 1.39-50",
+     "boky": "Lio",
+     "toko": 1,
+     "andininy_voalohany": 39,
+     "andininy_farany": 50,
+     "fanamarihana": null,
+     "mofonaina_androany": "Lio 1.39-50",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 96.1-10",
+      "Lio 1.39-50",
+      "1Tim 1.17-20"
+     ]
+    },
+    {
+     "date": "2027-12-23",
+     "name": "Alakamisy Sambatra",
+     "season": "",
+     "readings": [
+      "Sal 24.7-10",
+      "Mat 1.18-25",
+      "1Pet 4.10-11"
+     ],
+     "alahady": false,
+     "ref": "Mat 1.18-25",
+     "boky": "Mat",
+     "toko": 1,
+     "andininy_voalohany": 18,
+     "andininy_farany": 25,
+     "fanamarihana": null,
+     "mofonaina_androany": "Mat 1.18-25",
+     "mitovy": true,
+     "perikopa_source": [
+      "Sal 24.7-10",
+      "Mat 1.18-25",
+      "1Pet 4.10-11"
+     ]
+    },
+    {
+     "date": "2027-12-24",
+     "name": "Zoma Sambatra",
+     "season": "",
+     "readings": [
+      "Jer 13.15-17",
+      "Jao 1.6-13",
+      "Apo 7.11-12"
+     ],
+     "alahady": false,
+     "ref": "Jao 1.6-13",
+     "boky": "Jao",
+     "toko": 1,
+     "andininy_voalohany": 6,
+     "andininy_farany": 13,
+     "fanamarihana": null,
+     "mofonaina_androany": "Jao 1.6-13",
+     "mitovy": true,
+     "perikopa_source": [
+      "Jer 13.15-17",
+      "Jao 1.6-13",
+      "Apo 7.11-12"
+     ]
+    },
+    {
+     "date": "2027-12-25",
+     "name": "Krismasy",
+     "season": "",
+     "readings": [
+      "Isa 9.5-6",
+      "Jao 1.14-18",
+      "Gal 4.1-7"
+     ],
+     "alahady": false,
+     "ref": "Jao 1.14-18",
+     "boky": "Jao",
+     "toko": 1,
+     "andininy_voalohany": 14,
+     "andininy_farany": 18,
+     "fanamarihana": null,
+     "mofonaina_androany": "Jao 1.14-18",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 9.5-6",
+      "Jao 1.14-18",
+      "Gal 4.1-7"
+     ]
+    },
+    {
+     "date": "2027-12-26",
+     "name": "Alahady manaraka ny Krismasy",
+     "season": "",
+     "readings": [
+      "Isa 40.1-11",
+      "Mat 2.19-23",
+      "2Tim 1.6-12"
+     ],
+     "alahady": true,
+     "ref": "Mat 2.19-23",
+     "boky": "Mat",
+     "toko": 2,
+     "andininy_voalohany": 19,
+     "andininy_farany": 23,
+     "fanamarihana": "Fiantsoana - SEFALA",
+     "mofonaina_androany": "Mat 2.19-23",
+     "mitovy": true,
+     "perikopa_source": [
+      "Isa 40.1-11",
+      "Mat 2.19-23",
+      "2Tim 1.6-12"
+     ]
+    },
+    {
+     "date": "2027-12-27",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Pet 4.10-11"
+     ],
+     "alahady": false,
+     "ref": "1Pet 4.10-11",
+     "boky": "1Pet",
+     "toko": 4,
+     "andininy_voalohany": 10,
+     "andininy_farany": 11
+    },
+    {
+     "date": "2027-12-28",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Sal 24.7-10"
+     ],
+     "alahady": false,
+     "ref": "Sal 24.7-10",
+     "boky": "Sal",
+     "toko": 24,
+     "andininy_voalohany": 7,
+     "andininy_farany": 10
+    },
+    {
+     "date": "2027-12-29",
+     "name": "",
+     "season": "",
+     "readings": [
+      "1Tim 1.17-20"
+     ],
+     "alahady": false,
+     "ref": "1Tim 1.17-20",
+     "boky": "1Tim",
+     "toko": 1,
+     "andininy_voalohany": 17,
+     "andininy_farany": 20
+    },
+    {
+     "date": "2027-12-30",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Efe 3.20-21"
+     ],
+     "alahady": false,
+     "ref": "Efe 3.20-21",
+     "boky": "Efe",
+     "toko": 3,
+     "andininy_voalohany": 20,
+     "andininy_farany": 21
+    },
+    {
+     "date": "2027-12-31",
+     "name": "",
+     "season": "",
+     "readings": [
+      "Apo 5.13-14"
+     ],
+     "alahady": false,
+     "ref": "Apo 5.13-14",
+     "boky": "Apo",
+     "toko": 5,
+     "andininy_voalohany": 13,
+     "andininy_farany": 14
+    }
+   ]
+  }
+ ],
+ "loha": {
+  "fiangonana": "Fiangonan'i Jesoa Kristy eto Madagasikara",
+  "sampana": "Sampana Sekoly Alahady",
+  "lohateny": "Mofonaina",
+  "taona": 2027,
+  "famaritana": "Andalan-tsoratra masina hovakiana isanandro araka ny lohahevitry ny FJKM",
+  "andininy": {
+   "teny": "...Mahefà be mandrakariva amin'ny asan'ny Tompo...",
+   "ref": "1Kor 15.58"
+  },
+  "vidiny_ar": 1000
+ },
+ "lohateny": "Perikopa FJKM",
+ "taona": 2027,
+ "andininy": {
+  "teny": "Mahefà be mandrakariva amin'ny asan'ny Tompo",
+  "ref": "1Kor 15.58b"
+ },
+ "enim_bolana_voalohany": "Kristy miasa ho an'ny olona",
+ "enim_bolana_faharoa": "Kristiana miasa ho an'ny Tompo",
+ "_todo": [
+  "season (saison liturgique) non fournie par les sources 2027",
+  "fanamarihana (ex: FFKM, Karemy, Reformasiona) non affiche par l'ancienne version",
+  "mofonaina_androany et mitovy non utilises par l'ancienne version",
+  "pirinty (coquilles source) conserve tel quel: 2027-09-02 Mar 12.8-27 (probable 12.18-27), 2027-09-29 1Mpa18.1623, 2027-10-03 Alah.XVIX",
+  "loha (fiangonana, sampana, famaritana, andininy, vidiny_ar) non affiche",
+  "tsianjery du mois non affiche",
+  "alahady/boky/toko/andininy_* redondants avec ref",
+  "lectures au format point (Mat 13.16-17) acceptees par BibleRefParser"
+ ]
+}
