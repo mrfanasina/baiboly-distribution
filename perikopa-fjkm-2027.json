@@ -1,0 +1,865 @@
+{
+ "lohateny": "Perikopa FJKM",
+ "taona": 2027,
+ "andininy": {
+  "teny": "Mahefà be mandrakariva amin'ny asan'ny Tompo",
+  "ref": "1Kor 15.58b"
+ },
+ "enim_bolana_voalohany": "Kristy miasa ho an'ny olona",
+ "enim_bolana_faharoa": "Kristiana miasa ho an'ny Tompo",
+ "perikopa": [
+  {
+   "daty": "2027-01-01",
+   "anarana": "Taom-baovao",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 67.1-7",
+    "Mat 13.16-17",
+    "Heb 13.20-21"
+   ],
+   "mofonaina_androany": "Mat 13.16-17",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-01-03",
+   "anarana": "Alahady Epifania",
+   "fanamarihana": null,
+   "perikopa": [
+    "Gen 1.26-31",
+    "Jao 5.30-38",
+    "Rom 8.1-4"
+   ],
+   "mofonaina_androany": "Gen 1.26-31",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-01-10",
+   "anarana": "Alahady I manaraka ny Epifania",
+   "fanamarihana": null,
+   "perikopa": [
+    "Deo 11.1-9",
+    "Mat 16.13-19",
+    "Asa 19.11-22"
+   ],
+   "mofonaina_androany": "Deo 11.1-9",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-01-17",
+   "anarana": "Alahady II manaraka ny Epifania",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 145.8-21",
+    "Jao 6.47-51",
+    "1Kor 11.20-34"
+   ],
+   "mofonaina_androany": "Sal 145.8-21",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-01-24",
+   "anarana": "Alahady III manaraka ny Epifania",
+   "fanamarihana": "FFKM",
+   "perikopa": [
+    "Eks 14.1-14",
+    "Jao 14.8-11",
+    "1Jao 1.1-4"
+   ],
+   "mofonaina_androany": "Eks 14.1-14",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-01-31",
+   "anarana": "Alahady IV manaraka ny Epifania",
+   "fanamarihana": "Marary hoditra",
+   "perikopa": [
+    "Eze 20.39-44",
+    "Lio 7.18-23",
+    "Apo 3.14-22"
+   ],
+   "mofonaina_androany": "Eze 20.39-44",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-02-07",
+   "anarana": "Alahady V manaraka ny Epifania",
+   "fanamarihana": null,
+   "perikopa": [
+    "1Sam 1.21-28",
+    "Lio 2.39-52",
+    "1Tim 5.1-8"
+   ],
+   "mofonaina_androany": "1Sam 1.21-28",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-02-14",
+   "anarana": "Karemy I",
+   "fanamarihana": "Alahadin'ny Baiboly",
+   "perikopa": [
+    "Oha 4.20-27",
+    "Lio 8.19-21",
+    "Kol 3.16-17"
+   ],
+   "mofonaina_androany": "Oha 4.20-27",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-02-21",
+   "anarana": "Karemy II",
+   "fanamarihana": "Arsiva FJKM",
+   "perikopa": [
+    "Mpito 5.1-6",
+    "Mat 7.21-27",
+    "1Tim 5.21-25"
+   ],
+   "mofonaina_androany": "Mpito 5.1-6",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-02-28",
+   "anarana": "Karemy III",
+   "fanamarihana": null,
+   "perikopa": [
+    "Gen 17.9-14",
+    "Lio 2.21-24",
+    "Kol 2.8-15"
+   ],
+   "mofonaina_androany": "Gen 17.9-14",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-07",
+   "anarana": "Karemy IV",
+   "fanamarihana": null,
+   "perikopa": [
+    "Deo 26.16-19",
+    "Jao 4.39-42",
+    "Rom 8.26-30"
+   ],
+   "mofonaina_androany": "Deo 26.16-19",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-14",
+   "anarana": "Karemy V",
+   "fanamarihana": null,
+   "perikopa": [
+    "Mpits 3.7-10",
+    "Mat 15.21-28",
+    "2Pet 2.4-16"
+   ],
+   "mofonaina_androany": "Mpits 3.7-10",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-21",
+   "anarana": "Sampandrofia",
+   "fanamarihana": "Sampanasa SAF",
+   "perikopa": [
+    "Zef 3.14-20",
+    "Mar 11.1-11",
+    "Apo 11.15-19"
+   ],
+   "mofonaina_androany": "Mar 11.1-11",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-22",
+   "anarana": "Alatsinainy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Gen 48.13-22",
+    "Mar 11.12-14",
+    "Asa 5.19-23"
+   ],
+   "mofonaina_androany": "Mar 11.12-14",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-23",
+   "anarana": "Talata Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "2Tan 32.16-23",
+    "Mar 11.15-17",
+    "Jod 1-7"
+   ],
+   "mofonaina_androany": "Mar 11.15-17",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-24",
+   "anarana": "Alarobia Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "2Mpan 13.4-7",
+    "Mar 11.18-25",
+    "Asa 13.16-25"
+   ],
+   "mofonaina_androany": "Mar 11.18-25",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-25",
+   "anarana": "Alakamisy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Isa 53.7-9",
+    "Mar 14.17-25",
+    "Rom 3.21-26"
+   ],
+   "mofonaina_androany": "Mar 14.17-25",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-26",
+   "anarana": "Zoma Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 69.13-21",
+    "Mar 15.33-41",
+    "Heb 7.20-28"
+   ],
+   "mofonaina_androany": "Mar 15.33-41",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-03-28",
+   "anarana": "Paska",
+   "fanamarihana": null,
+   "perikopa": [
+    "Hos 13.14-15",
+    "Mar 16.1-8",
+    "Apo 1.17-20"
+   ],
+   "mofonaina_androany": "Hos 13.14-15",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-04-04",
+   "anarana": "Alahady I manaraka ny Paska",
+   "fanamarihana": "AFIFAB FJKM",
+   "perikopa": [
+    "Eks 12.29-36",
+    "Lio 9.21-27",
+    "2Kor 6.11-18"
+   ],
+   "mofonaina_androany": "Lio 9.21-27",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-04-11",
+   "anarana": "Alahady II manaraka ny Paska",
+   "fanamarihana": "DORKASY FJKM",
+   "perikopa": [
+    "Mpits 5.24-27",
+    "Lio 7.36-50",
+    "1Pet 3.1-7"
+   ],
+   "mofonaina_androany": "1Pet 3.1-7",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-04-18",
+   "anarana": "Alahady III manaraka ny Paska",
+   "fanamarihana": null,
+   "perikopa": [
+    "Deo 3.1-7",
+    "Lio 18.35-43",
+    "Apo 12.7-12"
+   ],
+   "mofonaina_androany": "Lio 10.17-20",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-04-25",
+   "anarana": "Alahady IV manaraka ny Paska",
+   "fanamarihana": "Asa TOPAZA",
+   "perikopa": [
+    "Sal 146.1-10",
+    "Jao 7.37-44",
+    "Heb 1.1-4"
+   ],
+   "mofonaina_androany": "Sal 146.1-10",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-02",
+   "anarana": "Alahady V manaraka ny Paska",
+   "fanamarihana": null,
+   "perikopa": [
+    "Eze 37.10-14",
+    "Jao 16.16-24",
+    "Asa 1.1-5"
+   ],
+   "mofonaina_androany": "Tit 2.6-15",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-05-06",
+   "anarana": "Andro niakarana",
+   "fanamarihana": null,
+   "perikopa": [
+    "2Mpan 2.9-14",
+    "Jao 3.9-16",
+    "Efe 4.7-10"
+   ],
+   "mofonaina_androany": "Asa 1.1-5",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-05-09",
+   "anarana": "Alahady VI manaraka ny Paska",
+   "fanamarihana": "Sampana Lehilahy Kristiana FJKM",
+   "perikopa": [
+    "1Sam 26.13-25",
+    "Mat 10.5-10",
+    "Rom 8.5-11"
+   ],
+   "mofonaina_androany": "1Sam 16.13-25",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-05-10",
+   "anarana": "Alatsinain'ny Fanahy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 104.24-35",
+    "Mat 11.28-30",
+    "Heb 2.1-4"
+   ],
+   "mofonaina_androany": "Mat 11.28-30",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-11",
+   "anarana": "Talatan'ny Fanahy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Eze 2.1-10",
+    "Mat 8.18-22",
+    "1Kor 6.12-20"
+   ],
+   "mofonaina_androany": "Eze 2.1-10",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-12",
+   "anarana": "Alarobian'ny Fanahy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Deo 34.5-12",
+    "Mat 5.1-12",
+    "Jak 4.4-10"
+   ],
+   "mofonaina_androany": "Mat 5.1-12",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-13",
+   "anarana": "Alakamisin'ny Fanahy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Jer 17.19-27",
+    "Mat 12.31-32",
+    "Tit 2.6-15"
+   ],
+   "mofonaina_androany": "Deo 34.5-12",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-05-14",
+   "anarana": "Zoman'ny Fanahy Masina",
+   "fanamarihana": null,
+   "perikopa": [
+    "Nom 11.16-25",
+    "Mat 22.41-46",
+    "Rom 14.12-18"
+   ],
+   "mofonaina_androany": "Mat 22.41-46",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-16",
+   "anarana": "Pentekosta",
+   "fanamarihana": null,
+   "perikopa": [
+    "Joe 3.1-5",
+    "Jao 14.15-17",
+    "Asa 10.44-48"
+   ],
+   "mofonaina_androany": "Asa 10.44-48",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-05-23",
+   "anarana": "Alahady Trinite",
+   "fanamarihana": "Mpiasa Foibe FJKM",
+   "perikopa": [
+    "Joe 1.10-20",
+    "Jao 1.32-34",
+    "Asa 4.27-31"
+   ],
+   "mofonaina_androany": "Rom 8.5-11",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-05-30",
+   "anarana": "Alahady I manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Ton 6.8-12",
+    "Mar 12.35-37",
+    "Kol 1.9-14"
+   ],
+   "mofonaina_androany": "Kol 1.9-14",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-06-06",
+   "anarana": "Alahady II manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Gen 22.15-19",
+    "Jao 6.52-59",
+    "Asa 3.25-26"
+   ],
+   "mofonaina_androany": "Gen 22.15-19",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-06-13",
+   "anarana": "Alahady III manaraka ny Trinite",
+   "fanamarihana": "SEKOLY FJKM",
+   "perikopa": [
+    "Oha 4.1-9",
+    "Mat 6.31-34",
+    "1Pet 2.11-17"
+   ],
+   "mofonaina_androany": "Jao 3.16-21",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-06-20",
+   "anarana": "Alahady IV manaraka ny Trinite",
+   "fanamarihana": "Sampana Vokovoko Manga FJKM",
+   "perikopa": [
+    "Lev 10.8-11",
+    "Lio 21.34-36",
+    "Efe 5.15-21"
+   ],
+   "mofonaina_androany": "Lio 21.34-36",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-06-27",
+   "anarana": "Alahady V manaraka ny Trinite",
+   "fanamarihana": "Aumonerie Nationale",
+   "perikopa": [
+    "Sal 9.7-12",
+    "Jao 15.1-8",
+    "1Pet 5.1-9"
+   ],
+   "mofonaina_androany": "Mat 28.16-20",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-07-04",
+   "anarana": "Alahady VI manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "1Tan 23.1-5",
+    "Mat 10.1-10",
+    "1Kor 12.27-31"
+   ],
+   "mofonaina_androany": "1Tan 23.1-5",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-07-11",
+   "anarana": "Alahady VII manaraka ny Trinite",
+   "fanamarihana": "Sampana Tanora Kristiana",
+   "perikopa": [
+    "Mpito 11.9-10",
+    "Jao 15.11-16",
+    "1Tim 4.6-12"
+   ],
+   "mofonaina_androany": "Lio 10.1-12",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-07-18",
+   "anarana": "Alahady VIII manaraka ny Trinite",
+   "fanamarihana": "Sampana Fivondronana Laika",
+   "perikopa": [
+    "Nom 16.23-35",
+    "Lio 10.1-12",
+    "1Kor 14.12-19"
+   ],
+   "mofonaina_androany": "1Kor 14.12-19",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-07-25",
+   "anarana": "Alahady IX manaraka ny Trinite",
+   "fanamarihana": "TPM sy IFRP",
+   "perikopa": [
+    "Jos 1.1-9",
+    "Jao 14.12-14",
+    "Asa 13.1-5"
+   ],
+   "mofonaina_androany": "1Sam 16.14-23",
+   "mitovy": false
+  },
+  {
+   "daty": "2027-08-01",
+   "anarana": "Alahady X manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Deo 31.1-8",
+    "Mat 14.24-36",
+    "Asa 4.13-22"
+   ],
+   "mofonaina_androany": "Mat 14.24-36",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-08-08",
+   "anarana": "Alahady XI manaraka ny Trinite",
+   "fanamarihana": "KFTM - Maritiora",
+   "perikopa": [
+    "Sal 40.1-10",
+    "Lio 12.4-7",
+    "Asa 5.26-32"
+   ],
+   "mofonaina_androany": "Asa 5.26-32",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-08-15",
+   "anarana": "Alahady XII manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Isa 41.8-13",
+    "Mar 5.35-43",
+    "Kol 2.4-7"
+   ],
+   "mofonaina_androany": "Isa 41.8-13",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-08-18",
+   "anarana": "Tsingerintaona FJKM",
+   "fanamarihana": null,
+   "perikopa": [
+    "Isa 21.11-12",
+    "Jao 6.22-27",
+    "1Tim 3.14-16"
+   ],
+   "mofonaina_androany": "Jao 6.22-27",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-08-22",
+   "anarana": "Alahady XIII manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Oha 16.1-9",
+    "Mat 10.16-20",
+    "Rom 12.9-13"
+   ],
+   "mofonaina_androany": "Mat 10.16-20",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-08-29",
+   "anarana": "Alahady XIV manaraka ny Trinite",
+   "fanamarihana": "Orphelinat FJKM - AKAFITA",
+   "perikopa": [
+    "Job 31.13-23",
+    "Jao 16.29-33",
+    "2Kor 4.7-11"
+   ],
+   "mofonaina_androany": "2Kor 4.7-11",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-09-05",
+   "anarana": "Alahady XV manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 119.9-16",
+    "Mat 7.15-20",
+    "2Pet 2.1-3"
+   ],
+   "mofonaina_androany": "Mat 7.15-20",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-09-12",
+   "anarana": "Alahady XVI manaraka ny Trinite",
+   "fanamarihana": "Sampanasa A.F.F",
+   "perikopa": [
+    "Eze 18.23-32",
+    "Mar 16.12-18",
+    "2Tim 4.1-5"
+   ],
+   "mofonaina_androany": "2Tim 4.1-5",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-09-19",
+   "anarana": "Alahady XVII manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Jer 28.10-17",
+    "Mar 7.1-13",
+    "2Jao 1.7-11"
+   ],
+   "mofonaina_androany": "Mar 7.1-13",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-09-26",
+   "anarana": "Alahady XVIII manaraka ny Trinite",
+   "fanamarihana": "Sampanasa FFP",
+   "perikopa": [
+    "Deo 13.2-6",
+    "Mat 16.5-12",
+    "2Tes 2.15-17"
+   ],
+   "mofonaina_androany": "Deo 13.2-6",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-10-03",
+   "anarana": "Alahady XIX manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 133.1-3",
+    "Mat 5.43-48",
+    "Jak 2.1-13"
+   ],
+   "mofonaina_androany": "Sal 133.1-3",
+   "mitovy": true,
+   "pirinty": "Alah.XVIX"
+  },
+  {
+   "daty": "2027-10-10",
+   "anarana": "Alahady XX manaraka ny Trinite",
+   "fanamarihana": "Radio Protestanta",
+   "perikopa": [
+    "2Tan 19.4-7",
+    "Jao 4.1-10",
+    "1Kor 12.1-13"
+   ],
+   "mofonaina_androany": "Jao 4.1-10",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-10-17",
+   "anarana": "Alahady XXI manaraka ny Trinite",
+   "fanamarihana": "Masera MAMRE",
+   "perikopa": [
+    "Nom 6.1-8",
+    "Mat 12.46-50",
+    "Rom 12.1-8"
+   ],
+   "mofonaina_androany": "Rom 12.1-8",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-10-24",
+   "anarana": "Alahady XXII manaraka ny Trinite",
+   "fanamarihana": "SAFIF FJKM",
+   "perikopa": [
+    "Deo 1.9-18",
+    "Lio 16.19-31",
+    "1Kor 3.1-9"
+   ],
+   "mofonaina_androany": "Deo 1.9-18",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-10-31",
+   "anarana": "Alahady XXIII manaraka ny Trinite",
+   "fanamarihana": "Reformasiona",
+   "perikopa": [
+    "Lev 25.39-46",
+    "Mat 23.1-12",
+    "Gal 3.23-29"
+   ],
+   "mofonaina_androany": "Gal 3.23-29",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-11-07",
+   "anarana": "Alahady XXIV manaraka ny Trinite",
+   "fanamarihana": null,
+   "perikopa": [
+    "Isa 35.1-4",
+    "Mat 24.42-44",
+    "Rom 5.1-5"
+   ],
+   "mofonaina_androany": "Isa 35.1-4",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-11-14",
+   "anarana": "Alahady XXV manaraka ny Trinite",
+   "fanamarihana": "Fitantanana ny Fananana FJKM (FIFA)",
+   "perikopa": [
+    "Eze 34.1-10",
+    "Lio 19.1-10",
+    "Fil 3.17-21"
+   ],
+   "mofonaina_androany": "Lio 19.1-10",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-11-21",
+   "anarana": "Alahady XXVI manaraka ny Trinite",
+   "fanamarihana": "SAMPATI",
+   "perikopa": [
+    "Isa 52.1-8",
+    "Jao 10.1-10",
+    "1Kor 9.15-18"
+   ],
+   "mofonaina_androany": "1Kor 9.15-18",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-11-28",
+   "anarana": "Advento I",
+   "fanamarihana": "KPMS",
+   "perikopa": [
+    "Isa 50.4-9",
+    "Mar 7.24-30",
+    "Heb 12.14-17"
+   ],
+   "mofonaina_androany": "Isa 50.4-9",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-05",
+   "anarana": "Advento II",
+   "fanamarihana": null,
+   "perikopa": [
+    "1Tan 16.23-27",
+    "Lio 19.37-38",
+    "Apo 5.13-14"
+   ],
+   "mofonaina_androany": "Lio 19.37-38",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-12",
+   "anarana": "Advento III",
+   "fanamarihana": "Sampana Sekoly Alahady",
+   "perikopa": [
+    "Sal 119.105-112",
+    "Mat 21.15-17",
+    "1Jao 3.1-6"
+   ],
+   "mofonaina_androany": "Sal 119.105-112",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-19",
+   "anarana": "Advento IV",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 66.1-4",
+    "Jao 9.24-38",
+    "Jod 24-25"
+   ],
+   "mofonaina_androany": "Jao 9.24-38",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-20",
+   "anarana": "Alatsinainy Sambatra",
+   "fanamarihana": null,
+   "perikopa": [
+    "Jos 7.16-19",
+    "Lio 1.26-29",
+    "2Pet 1.16-21"
+   ],
+   "mofonaina_androany": "Lio 1.26-29",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-21",
+   "anarana": "Talata Sambatra",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 8.1-9",
+    "Lio 1.30-38",
+    "Efe 3.20-21"
+   ],
+   "mofonaina_androany": "Lio 1.30-38",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-22",
+   "anarana": "Alarobia Sambatra",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 96.1-10",
+    "Lio 1.39-50",
+    "1Tim 1.17-20"
+   ],
+   "mofonaina_androany": "Lio 1.39-50",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-23",
+   "anarana": "Alakamisy Sambatra",
+   "fanamarihana": null,
+   "perikopa": [
+    "Sal 24.7-10",
+    "Mat 1.18-25",
+    "1Pet 4.10-11"
+   ],
+   "mofonaina_androany": "Mat 1.18-25",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-24",
+   "anarana": "Zoma Sambatra",
+   "fanamarihana": null,
+   "perikopa": [
+    "Jer 13.15-17",
+    "Jao 1.6-13",
+    "Apo 7.11-12"
+   ],
+   "mofonaina_androany": "Jao 1.6-13",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-25",
+   "anarana": "Krismasy",
+   "fanamarihana": null,
+   "perikopa": [
+    "Isa 9.5-6",
+    "Jao 1.14-18",
+    "Gal 4.1-7"
+   ],
+   "mofonaina_androany": "Jao 1.14-18",
+   "mitovy": true
+  },
+  {
+   "daty": "2027-12-26",
+   "anarana": "Alahady manaraka ny Krismasy",
+   "fanamarihana": "Fiantsoana - SEFALA",
+   "perikopa": [
+    "Isa 40.1-11",
+    "Mat 2.19-23",
+    "2Tim 1.6-12"
+   ],
+   "mofonaina_androany": "Mat 2.19-23",
+   "mitovy": true
+  }
+ ]
+}
