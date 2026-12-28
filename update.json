@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "version_code": 5,
-  "version_name": "5.5-beta",
-  "apk_url": "https://github.com/mrfanasina/Baiboly-Releases/releases/download/5.5-beta/Baiboly-v5.5.apk",
+  "version_name": "5.6",
+  "apk_url": "https://github.com/mrfanasina/Baiboly-Releases/releases/download/5.6/Baiboly-v5.6.apk",
   "file_size": 39508634,
   "sha256": "b3fd7060a29daf65da193f6fd513298ae7e0927fb340e629a629c4da1d84e59d",
-  "published_at": "2026-12-20",
+  "published_at": "2026-12-28",
   "forced": false,
   "min_supported_version_code": 1,
   "changelog": [
-    "Fanatsarana ny fanamboarana fandaharana "
+    "2027"
  ]
 }
