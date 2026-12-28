@@ -7,6 +7,22 @@
       "title": "Application Baiboly",
       "order": 1,
       "items": [
+                {
+          "id": "baiboly-5.3",
+          "title": "Baiboly 5.3",
+          "description": "Dernière version de l'application.",
+          "type": "apk",
+          "url": "https://github.com/mrfanasina/Baiboly-Releases/releases/download/5.6/Baiboly-v5.6.apk",
+          "mime_type": "application/vnd.android.package-archive",
+          "file_name": "Baiboly-v5.6.apk",
+          "file_size": 39879213,
+          "sha256": "",
+          "version": "5.6",
+          "status": ["latest"],
+          "published_at": "2026-12-28",
+          "language": "mg",
+          "enabled": true
+        },
         {
           "id": "baiboly-5.3",
           "title": "Baiboly 5.3",
@@ -18,7 +34,7 @@
           "file_size": 39879213,
           "sha256": "",
           "version": "5.3",
-          "status": ["latest", "stable"],
+          "status": ["old"],
           "published_at": "2026-11-24",
           "language": "mg",
           "enabled": true
